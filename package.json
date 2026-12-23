@@ -11,7 +11,8 @@
     "typecheck": "tsc -b --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "release": "npm run build && cp dist/forensic_analysis_app.html forensic_analysis_app.html"
+    "release": "npm run build && cp dist/forensic_analysis_app.html forensic_analysis_app.html",
+    "showcase": "node scripts/build-showcase.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.6.0",
