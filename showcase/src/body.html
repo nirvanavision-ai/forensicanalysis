@@ -1,0 +1,294 @@
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 40 40">
+    <path d="M8 6h24a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H18l-6.5 5.2a.7.7 0 0 1-1.1-.6V26H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4z" fill="none" stroke="#f6f3ec" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M11 13.5h18M11 18.5h11" stroke="#f6f3ec" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M17 35.5c4 0 6-2.4 10-2.4s6 2.4 9 2.4" fill="none" stroke="#c5bbe8" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="top" id="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Subtext, back to top"><svg width="34" height="34" aria-hidden="true"><use href="#logo"/></svg>Subtext</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#how">How it reads</a>
+      <a href="#demo">The example</a>
+      <a href="#standard">Its standard</a>
+      <a href="#try">Try it</a>
+      <a href="#safety">Privacy</a>
+    </nav>
+    <span class="esc" aria-hidden="true">Esc Esc</span>
+    <button class="exit" id="exitBtn" type="button" title="Leave this page now. Press Esc twice to do the same.">
+      <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h4M12 6l-4 4 4 4M8 10h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Quick exit
+    </button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top" aria-labelledby="h1">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div>
+      <h1 id="h1">See what was <em>actually</em> said.</h1>
+      <p class="lede">Paste a conversation that left you confused. Subtext shows what each person asked for, how it was answered, and where it went sideways, with every point tied to the exact words.</p>
+      <div class="ctas">
+        <a class="btn pri" href="#demo">Watch it read a conversation <svg width="18" height="18" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="btn ghost" href="https://forcecuddle.com" rel="noopener">Open Subtext</a>
+      </div>
+      <p class="fine">For anyone who left a conversation thinking “something felt wrong, but I can’t explain it.” Educational, not diagnostic: it reads words, not minds.</p>
+    </div>
+    <figure class="lens" id="lens" aria-labelledby="lensCap">
+      <div class="lens-bar">
+        <span class="t">Saturday night <span class="fict">Fictional example</span></span>
+        <span class="small" id="lensCap">Move the lens over the words</span>
+      </div>
+      <div class="lens-stage" id="lensStage">
+        <div class="layer under" id="lensUnder" aria-hidden="true"></div>
+        <div class="layer over" id="lensOver"></div>
+        <div class="rim" id="rim" aria-hidden="true"></div>
+      </div>
+      <div class="lens-foot">
+        <span>Underneath each line: what it does, and what it leaves unanswered.</span>
+        <button class="toggle" id="lensAll" type="button" aria-pressed="false">Show all of it</button>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="band paper" id="how" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-how">The same nine questions, every time.</h2>
+      <p class="lede">A chat assistant answers whatever you happen to ask. Subtext asks the same nine questions of every conversation, in the same order, whoever is asking. Pick one to see how it answered for the fictional Saturday night.</p>
+    </div>
+    <div class="qs">
+      <ul class="qlist" id="qlist" role="tablist" aria-label="Core questions" aria-orientation="vertical"></ul>
+      <div class="qans" id="qans" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band demo" id="demo" aria-labelledby="h-demo">
+  <div class="wrap">
+    <div class="head">
+      <p><span class="fict">Fictional example</span></p>
+      <h2 id="h-demo" style="margin-top:18px">Watch it read Saturday night.</h2>
+      <p class="lede">Sam, Jules and Rowan are a triad. Sam raises a night when their no to staying over was asked about again. Scroll through all thirty turns: each passage the analysis comments on lights up, the map of who did what to whom fills in, and nothing gets a label without the words to back it.</p>
+      <p class="small" style="margin-top:14px">The people and the conversation are invented to show how Subtext works. Quotes, notes and confidence labels are the app’s own output for this example.</p>
+    </div>
+    <div class="mobile-arc" aria-hidden="true"><div class="arc" id="arcM"></div></div>
+    <div class="scrolly">
+      <div class="panel" id="panel">
+        <div class="card">
+          <h4>The conversation at a glance</h4>
+          <div class="arc" id="arc" role="group" aria-label="One bar per turn. Select a bar to jump to that turn."></div>
+          <div class="arc-ax"><span>00:00</span><span>Bar height is word count, not speaking time</span><span>02:42</span></div>
+        </div>
+        <div class="card map">
+          <h4>Who did what, to whom</h4>
+          <svg id="map" viewBox="0 30 540 340" role="img" aria-labelledby="mapT"><title id="mapT">Relationship map: Sam, Jules and Rowan, with Dee, who is not present. Lines appear as the conversation reaches the passage that supports them.</title></svg>
+        </div>
+        <div class="card nowcard" id="nowcard" aria-live="polite"></div>
+      </div>
+      <div class="turns" id="turns"></div>
+    </div>
+    <div class="head" style="margin-top:clamp(64px,8vw,110px);margin-bottom:0">
+      <h2>What it found, and how sure it is.</h2>
+      <p class="lede">Six findings, each with its basis, a confidence word and the passages behind it. Saturday itself is reported, not recorded, and the findings say so.</p>
+    </div>
+    <div class="findings" id="findings"></div>
+  </div>
+</section>
+
+<section class="band layers" id="layers" aria-labelledby="h-lay">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-lay">One sentence. Five kinds of knowing.</h2>
+      <p class="lede" style="color:var(--ink2)">The most important habit in Subtext is keeping these apart. A transcript proves someone said something. It doesn’t prove that what they said is true, and it can’t tell you why they said it.</p>
+    </div>
+    <div class="lay-grid">
+      <div class="sentence">
+        <div class="who"><i></i>Jules <span style="color:var(--fog);font-weight:600">01:10</span></div>
+        <blockquote><span class="ann1">[crosstalk]</span> — and Dee said you’ve been pulling away from us for weeks anyway.</blockquote>
+        <p>From the fictional Saturday night. Dee is not in the conversation.</p>
+      </div>
+      <div class="strata" id="strata">
+        <div class="stratum s1"><h3>Documented <small>Words that appear in the transcript</small></h3><p>Jules said these words at 01:10, while Sam was still speaking. The overlap is marked [crosstalk] by whoever wrote the transcript.</p></div>
+        <div class="stratum s2"><h3>Reported event <small>Someone’s account of something outside the conversation</small></h3><p>That Dee said Sam has been pulling away for weeks. Reported second-hand by Jules. The transcript shows it was said, not that it happened as described.</p></div>
+        <div class="stratum s3"><h3>Supplied context <small>Background given separately, not verified</small></h3><p>A six-month triad; Jules and Rowan were together first. Nothing was supplied about Dee. Context orients the reading and is never used as evidence.</p></div>
+        <div class="stratum s4"><h3>Interpretation <small>An explanation the analysis proposes</small></h3><p>An absent person’s opinion is brought in while Saturday is being discussed: a topic change away from Sam’s concern. <span class="conf strong" style="vertical-align:middle">Strong support</span></p></div>
+        <div class="stratum s5"><h3>Unknown <small>What this material cannot establish</small></h3><p>What Dee said, when, and why Jules discussed the relationship with Dee. Tone can’t be checked: there is no audio.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band integrity" id="standard" aria-labelledby="h-std">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:0">
+      <h2 id="h-std">A second opinion that doesn’t just take your side.</h2>
+      <p class="lede">Ask a general chatbot whether you were wronged and it tends to agree with whoever is asking. Researchers call this sycophancy and found it across five leading AI assistants (Sharma et al., 2023). Subtext is built the other way round: fixed questions, checked quotes, curated sources, and one standard for everyone in the room.</p>
+    </div>
+    <div class="figs">
+      <div class="fig"><b>167<small> of 167</small></b><p>quotes in the Saturday night example match the transcript word for word. Any quote that doesn’t is flagged on screen, never hidden.</p></div>
+      <div class="fig"><b>97</b><p>curated concept cards. The analysis can only cite ideas from this list, so it can’t invent a study or a citation.</p></div>
+      <div class="fig"><b>71<small> of 144</small></b><p>sources checked against the publisher, journal or Crossref record. The rest are labelled “Not yet confirmed”.</p></div>
+      <div class="fig"><b>4<small> words</small></b><p>for confidence: Strong, Moderate, Tentative, Not established. No percentages, no personality ratings, no abuse scores.</p></div>
+    </div>
+    <div class="same">
+      <div class="box">
+        <h3>It holds the person asking to the same standard.</h3>
+        <p class="small" style="color:var(--mist)">In the example, Sam is the one using Subtext. Sam’s own generalisation gets flagged too, along with the fact that Sam caught it.</p>
+        <div class="said-line"><span class="by">Sam · 01:47</span>“You always turn it around.”</div>
+        <p class="arrow"><span class="tag k-c">Hasty generalisation</span> Sam generalises in return, and immediately corrects it:</p>
+        <div class="said-line alt"><span class="by">Sam · same turn</span>“Okay, that’s not fair of me, not always.”</div>
+      </div>
+      <div class="box">
+        <h3>It shows what accountability could sound like.</h3>
+        <p class="small" style="color:var(--mist)">Not a verdict on Jules. A version of the same point that owns the conduct while keeping Jules’s intent.</p>
+        <div class="said-line"><span class="by">Jules · 00:24 · what was said</span>“I asked. I didn’t force anyone. Asking twice isn’t pressure, that’s communication.”</div>
+        <p class="arrow"><svg width="18" height="18" aria-hidden="true"><use href="#arrow"/></svg> An accountable version, generated by the analysis:</p>
+        <div class="said-line alt"><span class="by">Suggested wording · not something Jules said</span>“I did ask you again after you said no, and I brought up Rowan. I didn’t mean it as pressure, but I can see that it was. I’m sorry.”</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="triads" aria-labelledby="h-tri">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-tri">Built for more than two.</h2>
+      <p class="lede">Couples, triads, throuples and polycules get the same respect. Non-monogamy isn’t treated as a red flag, and hierarchy, jealousy or different desires aren’t mistreatment by themselves. What Subtext checks is what can go wrong when there are more than two people in the room. These are its eight checks, as they came out for Saturday night.</p>
+    </div>
+    <div class="triad-grid">
+      <div>
+        <div class="orbit"><svg id="orbit" viewBox="-230 -230 460 460" role="img" aria-label="Three partners, each with their own circle of consent inside the shared space."></svg></div>
+        <p style="font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);line-height:1.25;margin-top:18px;text-align:center">Consent stays individual. A group agreement can’t say yes for you.</p>
+      </div>
+      <ul class="checks" id="checks"></ul>
+    </div>
+    <div class="agree" id="agree"></div>
+  </div>
+</section>
+
+<section class="band repair" id="repair" aria-labelledby="h-rep">
+  <div class="wrap">
+    <div class="head">
+      <p><span class="fict">Fictional example</span></p>
+      <h2 id="h-rep" style="margin-top:18px">It recognises good faith, too.</h2>
+      <p class="lede">After the dinner: Alex told two friends about Morgan’s diagnosis before Morgan had told anyone outside family. What follows is what accountable repair tends to look like. It is specific, unhurried, and not conditional on being forgiven.</p>
+    </div>
+    <div class="thread" id="thread"></div>
+    <p class="never">Positive signs never cancel out harmful ones. The breach is still listed first.</p>
+  </div>
+</section>
+
+<section class="band" id="try" aria-labelledby="h-try" style="background:var(--night)">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-try">Try the keyword scan, right here.</h2>
+      <p class="lede">This is the offline scan from the app, running on this page. Type or paste a few lines and watch the cues appear. Nothing you type leaves your device or is saved.</p>
+    </div>
+    <div class="presets" role="group" aria-label="Fictional samples">
+      <span class="small">Fictional samples:</span>
+      <button class="chip" type="button" data-s="0" aria-pressed="true">Pushed after a no</button>
+      <button class="chip" type="button" data-s="1" aria-pressed="false">Turned around</button>
+      <button class="chip" type="button" data-s="2" aria-pressed="false">A real repair</button>
+      <button class="chip" type="button" id="scanClear">Clear</button>
+    </div>
+    <div class="scan">
+      <label class="sr" for="scanIn">Text to scan</label>
+      <textarea id="scanIn" spellcheck="false" autocomplete="off"></textarea>
+      <div class="scan-out" aria-live="polite">
+        <div class="txt" id="scanTxt"></div>
+        <div class="cues" id="scanCues"></div>
+      </div>
+    </div>
+    <p class="small" style="margin-top:16px;max-width:80ch">Cues point to words worth a second look. They are not findings. The same “I’m sorry” can open an apology or an excuse, and only the full analysis reads who said what, to whom, and what came before.</p>
+  </div>
+</section>
+
+<section class="band paper" id="playbook" aria-labelledby="h-pb">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-pb">Words you could use, if you choose to.</h2>
+      <p class="lede">Every option is tied to a finding. Each comes with a follow-up, what to say if the conversation goes one way or another, and when to stop. These are from the fictional Saturday night.</p>
+    </div>
+    <div class="presets" id="goals" role="tablist" aria-label="Goals"></div>
+    <div class="pb">
+      <div class="script" id="script" role="tabpanel"></div>
+      <div class="stopbox" id="stopbox"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band product" id="app" aria-labelledby="h-app">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-app">Five tabs. One standard.</h2>
+      <p class="lede">The app itself: one self-contained file that opens in any modern browser. Paste or upload, analyse, then explore. These are real screens from the fictional Saturday night.</p>
+    </div>
+    <div class="shots">
+      <div class="stage3d" id="stage3d"><div class="screen" id="screen"><img id="shot" alt="" src="data:image/webp;base64,{{SCREEN_BRIEFING}}" width="1440" height="900"></div></div>
+      <div class="phone"><img alt="Subtext on a phone: the executive briefing for the Saturday night example" src="data:image/webp;base64,{{SCREEN_PHONE}}" width="390" height="664" loading="lazy"></div>
+    </div>
+    <div class="tabs5" id="tabs5" role="tablist" aria-label="App screens"></div>
+    <p class="tabdesc" id="tabdesc" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="band kb" id="kb" aria-labelledby="h-kb">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-kb">Ninety-seven ideas, each labelled for what it can’t show.</h2>
+      <p class="lede">Research, theory, clinical formulations, practitioner techniques, logic standards and popular terms carry different weight, so Subtext keeps them apart. Every card says what the idea is, how it’s used, and its limits. Each dot is one card; touch one to read it.</p>
+    </div>
+    <div class="kb-grid">
+      <div>
+        <div class="sky" id="sky"><svg id="skysvg" viewBox="0 0 1000 800" role="img" aria-label="Constellation of 97 concept cards grouped by domain and coloured by kind of evidence"></svg></div>
+        <div class="kinds" id="kinds" role="group" aria-label="Kinds of evidence"></div>
+      </div>
+      <div class="kbcard">
+        <label class="sr" for="kbq">Search the concept cards</label>
+        <input class="kbsearch" id="kbq" type="search" placeholder="Search 97 cards, e.g. DARVO" autocomplete="off">
+        <div class="results" id="kbres"></div>
+        <div id="kbdetail" aria-live="polite" style="display:grid;gap:12px"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="safety" aria-labelledby="h-safe">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-safe">Private by default. Honest about its limits.</h2>
+      <p class="lede">Some people open Subtext on a shared phone, or in a house where someone might look over their shoulder. It was built with that in mind.</p>
+    </div>
+    <div class="priv" id="priv"></div>
+    <div class="honest">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="14" fill="none" stroke="#5b4c9e" stroke-width="2.4"/><path d="M17 10v9M17 23.5v.5" stroke="#5b4c9e" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <p><b>Subtext is an educational tool.</b> It doesn’t diagnose anyone, detect lies, assess risk or replace a qualified professional. It reads words, not tone, intent or history it wasn’t given. A trained domestic abuse or relationship support service can help you think through next steps and stay safe.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band end" aria-labelledby="h-end">
+  <div class="wrap">
+    <h2 id="h-end">Something felt wrong. Now you can <em>see why.</em></h2>
+    <div class="ctas">
+      <a class="btn pri" href="https://forcecuddle.com" rel="noopener">Open Subtext <svg width="18" height="18" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="btn ghost" href="https://github.com/nirvanavision-ai/forensicanalysis" rel="noopener">View the source</a>
+    </div>
+    <p class="danger"><b>If you are in danger right now,</b> call your local emergency number: 911 in the US and Canada, 999 in the UK, 112 across the EU. Then, when it’s safe, a domestic abuse support service can help you plan.</p>
+    <div class="foot">
+      <span style="display:flex;gap:10px;align-items:center"><svg width="26" height="26" aria-hidden="true"><use href="#logo"/></svg>Subtext: Interpersonal Analysis &amp; Strategy</span>
+      <span>Both examples are fictional. This page loads nothing from the internet and stores nothing.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<div class="cover" id="cover" aria-hidden="true"><p style="font-size:22px">Weather</p><p style="color:#5f6368">Search for a city to see the forecast.</p></div>

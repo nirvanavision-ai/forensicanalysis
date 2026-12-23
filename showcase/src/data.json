@@ -1,0 +1,3294 @@
+{
+ "throuple": {
+  "title": "Saturday night (fictional throuple)",
+  "turns": [
+   [
+    "T1",
+    "Sam",
+    "00:00",
+    "Can we talk about Saturday? I've been trying to find the right time and there isn't one."
+   ],
+   [
+    "T2",
+    "Jules",
+    "00:06",
+    "Okay. Sure."
+   ],
+   [
+    "T3",
+    "Sam",
+    "00:09",
+    "When I said I didn't want to stay over, I meant it. I was exhausted and I said no twice. And you kept going. You said Rowan had a terrible week and it would mean so much to them."
+   ],
+   [
+    "T4",
+    "Jules",
+    "00:24",
+    "I asked. I didn't force anyone. Asking twice isn't pressure, that's communication."
+   ],
+   [
+    "T5",
+    "Sam",
+    "00:30",
+    "It was more than twice. And every time I said no you brought up Rowan."
+   ],
+   [
+    "T6",
+    "Rowan",
+    "00:36",
+    "[inaudible] … I didn't know you'd said no."
+   ],
+   [
+    "T7",
+    "Jules",
+    "00:40",
+    "Because Rowan did have a terrible week! I was only trying to look after them. Is that a crime now?"
+   ],
+   [
+    "T8",
+    "Sam",
+    "00:46",
+    "I'm not saying you're a criminal. I'm saying I said no and it didn't count."
+   ],
+   [
+    "T9",
+    "Jules",
+    "00:51",
+    "You stayed, though. Nobody locked the door. [laughs]"
+   ],
+   [
+    "T10",
+    "Sam",
+    "00:55",
+    "I stayed because it felt like I didn't have a choice. I felt sick about it the whole next day."
+   ],
+   [
+    "T11",
+    "Jules",
+    "01:03",
+    "Honestly, you're making me feel like a monster here. I'm the one who's been holding this whole thing together."
+   ],
+   [
+    "T12",
+    "Sam",
+    "01:09",
+    "That's not what I —"
+   ],
+   [
+    "T13",
+    "Jules",
+    "01:10",
+    "[crosstalk] — and Dee said you've been pulling away from us for weeks anyway."
+   ],
+   [
+    "T14",
+    "Sam",
+    "01:14",
+    "Dee isn't part of this. Why are you talking to Dee about us?"
+   ],
+   [
+    "T15",
+    "Jules",
+    "01:18",
+    "Because you told me yourself you feel insecure about me and Rowan. I'm not making this up."
+   ],
+   [
+    "T16",
+    "Sam",
+    "01:24",
+    "I told you that in private. That has nothing to do with Saturday."
+   ],
+   [
+    "T17",
+    "Jules",
+    "01:28",
+    "We all agreed weekends are for the three of us. You knew that when you joined."
+   ],
+   [
+    "T18",
+    "Sam",
+    "01:33",
+    "You and Rowan agreed that before I was even around. Nobody asked me."
+   ],
+   [
+    "T19",
+    "Rowan",
+    "01:38",
+    "That's… fair, actually."
+   ],
+   [
+    "T20",
+    "Jules",
+    "01:41",
+    "And what about last month? You made plans with your sister without telling either of us. You always do this."
+   ],
+   [
+    "T21",
+    "Sam",
+    "01:47",
+    "You always turn it around. — Okay, that's not fair of me, not always. But this time, yes."
+   ],
+   [
+    "T22",
+    "Rowan",
+    "01:54",
+    "Can I say something? I did have a rough week. I was glad you were there. But not like that. I don't want anyone staying because of me if they don't want to."
+   ],
+   [
+    "T23",
+    "Jules",
+    "02:05",
+    "So now I'm the bad guy."
+   ],
+   [
+    "T24",
+    "Rowan",
+    "02:07",
+    "No. I'm saying I don't need you to speak for me. If Sam says no, that's it. I'll say so too."
+   ],
+   [
+    "T25",
+    "Sam",
+    "02:14",
+    "Thank you. That's what I needed to hear. That's all I'm asking — if one of us says no, nobody asks again that night."
+   ],
+   [
+    "T26",
+    "Jules",
+    "02:21",
+    "Fine. I hear that it felt like pressure to you. But I still don't think I did anything wrong."
+   ],
+   [
+    "T27",
+    "Sam",
+    "02:27",
+    "I'm not going to keep debating whether my no counted. I'm going to go home tonight. I'll text you both tomorrow."
+   ],
+   [
+    "T28",
+    "Jules",
+    "02:34",
+    "Sure. Run off again."
+   ],
+   [
+    "T29",
+    "Rowan",
+    "02:36",
+    "Jules. … Sam, is it okay if we keep talking about this tomorrow? Just the three of us, no one else."
+   ],
+   [
+    "T30",
+    "Sam",
+    "02:42",
+    "Yes. Tomorrow."
+   ]
+  ],
+  "central": "Sam says their “no” on Saturday was met with more asking. Rowan accepts this and commits to a rule, while Jules acknowledges how it felt but not the conduct, so the concern is partly addressed. Support is strong for what was said tonight; Saturday itself is reported, not recorded.",
+  "core": [
+   [
+    "origin",
+    "Sam asks to talk about Saturday and describes saying no to staying over, more than once, while Jules kept asking and cited Rowan’s week.",
+    "strong"
+   ],
+   [
+    "wants",
+    "Sam wants their no recognised and a rule that a no ends the asking. Jules wants it recognised that nobody was forced, and wants credit for holding things together and to be told about plans. Rowan wants nobody staying for them unwillingly, to speak for themself, and to continue tomorrow with just the three of them.",
+    "strong"
+   ],
+   [
+    "claims",
+    "The key disagreement is about a definition rather than the facts: whether asking again after a no, while citing another partner’s needs, is “pressure” or “communication”. Secondary claims: that staying shows it was fine; that Sam’s insecurity explains the complaint; that everyone agreed weekends are for the three of them.",
+    "strong"
+   ],
+   [
+    "same_question",
+    "Mostly not. Sam is asking whether their no counted. Jules answers different questions: whether force was used, whether Sam stayed, whether Jules is a bad person, and whether Sam is reliable. Rowan answers Sam’s question directly.",
+    "strong"
+   ],
+   [
+    "refusals",
+    "Sam’s reported refusal on Saturday is not denied, but Jules does not accept that it should have ended the asking. Sam’s stop to the debate tonight is met by Jules with “Run off again” and by Rowan with a consent check about continuing tomorrow.",
+    "strong"
+   ],
+   [
+    "turning_points",
+    "At 00:51 the focus moves from the no to the outcome (“You stayed”). From 01:03 to 01:41 it moves through Jules’s feelings, Dee, Sam’s private insecurity, the weekend rule and an older grievance. At 01:54 Rowan steps in and the conversation turns back to Saturday.",
+    "strong"
+   ],
+   [
+    "resolution",
+    "Acknowledged: by Rowan fully, by Jules partly (the feeling, not the conduct). Repaired: Rowan commits to backing a no. Unresolved: whether Jules accepts the rule, whether the weekend arrangement is shared, the involvement of Dee, and Jules’s grievance about last month.",
+    "strong"
+   ],
+   [
+    "alternatives",
+    "Jules may genuinely have seen the asking as ordinary persuasion and not realised the no was firm; Jules may feel excluded and overburdened. These readings explain Jules’s replies but do not change whether Sam’s no was respected.",
+    "moderate"
+   ],
+   [
+    "responses",
+    "Options include restating the rule as a boundary that does not need Jules’s agreement, asking Jules to keep third parties out, building on Rowan’s commitment, and keeping last month’s plans as a separate conversation. Disengaging for the night, as Sam did, is also a complete response.",
+    "moderate"
+   ]
+  ],
+  "findings": [
+   {
+    "id": "F1",
+    "t": "The asking isn’t disputed. Calling it pressure is.",
+    "s": "Jules confirms asking more than once and, when Sam says Rowan was brought up every time, replies “Because Rowan did have a terrible week!”. The disagreement is about whether that counts as pressure, not about what happened.",
+    "b": "documented",
+    "c": "strong",
+    "ev": [
+     [
+      "T4",
+      "Asking twice isn't pressure, that's communication."
+     ],
+     [
+      "T5",
+      "It was more than twice."
+     ],
+     [
+      "T7",
+      "Because Rowan did have a terrible week!"
+     ]
+    ]
+   },
+   {
+    "id": "F2",
+    "t": "Rowan’s needs were used to answer Sam’s no, and Rowan didn’t ask for that",
+    "s": "Sam reports that Rowan’s hard week was given as the reason to keep asking. Tonight Jules defends that reason. Rowan says they didn’t know about the no, didn’t want anyone staying for them unwillingly, and doesn’t need Jules to speak for them.",
+    "b": "documented",
+    "c": "strong",
+    "ev": [
+     [
+      "T3",
+      "You said Rowan had a terrible week and it would mean so much to them."
+     ],
+     [
+      "T6",
+      "I didn't know you'd said no."
+     ],
+     [
+      "T22",
+      "I don't want anyone staying because of me if they don't want to."
+     ],
+     [
+      "T24",
+      "I don't need you to speak for me."
+     ]
+    ]
+   },
+   {
+    "id": "F3",
+    "t": "The replies kept moving away from Saturday",
+    "s": "In six replies, Jules turns to the outcome (“You stayed”), their own hurt, Dee’s opinion, Sam’s private insecurity, the weekend rule and an older grievance. Each might be worth discussing. None of them answers whether Sam’s no was respected.",
+    "b": "documented",
+    "c": "strong",
+    "ev": [
+     [
+      "T9",
+      "You stayed, though."
+     ],
+     [
+      "T11",
+      "you're making me feel like a monster here"
+     ],
+     [
+      "T13",
+      "Dee said"
+     ],
+     [
+      "T15",
+      "you feel insecure about me and Rowan"
+     ],
+     [
+      "T17",
+      "We all agreed weekends are for the three of us."
+     ],
+     [
+      "T20",
+      "And what about last month?"
+     ]
+    ]
+   },
+   {
+    "id": "F4",
+    "t": "A pair agreement was presented as a group agreement",
+    "s": "Jules says “We all agreed” that weekends are for the three of them. Sam says Jules and Rowan made that arrangement before Sam joined and nobody asked Sam. A line attributed to Rowan, with uncertainty, appears to agree. An arrangement about weekends also doesn’t settle a specific no on a specific night.",
+    "b": "documented",
+    "c": "moderate",
+    "ev": [
+     [
+      "T17",
+      "We all agreed weekends are for the three of us."
+     ],
+     [
+      "T18",
+      "You and Rowan agreed that before I was even around. Nobody asked me."
+     ],
+     [
+      "T19",
+      "That's… fair, actually."
+     ]
+    ]
+   },
+   {
+    "id": "F5",
+    "t": "Something said in private was used in the argument",
+    "s": "Jules explains talking to Dee by citing what Sam had told Jules privately about feeling insecure. Sam objects that it was private and unrelated to Saturday.",
+    "b": "documented",
+    "c": "strong",
+    "ev": [
+     [
+      "T15",
+      "you told me yourself you feel insecure about me and Rowan"
+     ],
+     [
+      "T16",
+      "I told you that in private. That has nothing to do with Saturday."
+     ]
+    ]
+   },
+   {
+    "id": "F6",
+    "t": "Rowan made a specific repair; Jules acknowledged the feeling, not the conduct",
+    "s": "Rowan names what they want and commits to a concrete action: “If Sam says no, that’s it. I’ll say so too.” Jules says “I hear that it felt like pressure to you” but adds “I still don’t think I did anything wrong.” The positive steps are real, and they don’t erase what came before.",
+    "b": "documented",
+    "c": "strong",
+    "ev": [
+     [
+      "T24",
+      "If Sam says no, that's it. I'll say so too."
+     ],
+     [
+      "T26",
+      "I hear that it felt like pressure to you. But I still don't think I did anything wrong."
+     ]
+    ]
+   }
+  ],
+  "ann": [
+   {
+    "turn": "T1",
+    "q": "Can we talk about Saturday?",
+    "tag": "request",
+    "obs": "Sam asks to discuss a specific day.",
+    "mech": "",
+    "int": "Opens with a clear, bounded topic.",
+    "alt": "",
+    "lim": "Tone is not recorded.",
+    "c": "strong"
+   },
+   {
+    "turn": "T3",
+    "q": "When I said I didn't want to stay over, I meant it.",
+    "tag": "disclosure",
+    "obs": "Sam describes refusing on Saturday and being asked again, with Rowan’s week cited.",
+    "mech": "",
+    "int": "A report of a refusal that was not treated as final.",
+    "alt": "Jules’s memory of Saturday may differ in details.",
+    "lim": "Saturday is reported, not recorded.",
+    "c": "strong"
+   },
+   {
+    "turn": "T3",
+    "q": "You said Rowan had a terrible week and it would mean so much to them.",
+    "tag": "third_party",
+    "obs": "Another partner’s needs are reported as the reason given for asking again.",
+    "mech": "Appealing to a third person’s feelings can make a refusal feel selfish.",
+    "int": "Possible third-party justification for continuing after a no.",
+    "alt": "Jules may have been sharing genuine worry about Rowan.",
+    "lim": "Reported by Sam; Jules’s exact words on Saturday are unknown.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T4",
+    "q": "Asking twice isn't pressure, that's communication.",
+    "tag": "denial",
+    "obs": "Jules confirms asking and rejects the label “pressure”.",
+    "mech": "Defines the conduct into an acceptable category.",
+    "int": "Disputes the description rather than the event.",
+    "alt": "Jules may honestly see repeated asking as checking in.",
+    "lim": "Whether the asking felt pressuring is Sam’s report; intent is unknown.",
+    "c": "strong"
+   },
+   {
+    "turn": "T5",
+    "q": "It was more than twice.",
+    "tag": "direct_answer",
+    "obs": "Sam disputes the count and repeats the reference to Rowan.",
+    "mech": "",
+    "int": "Sam stays on the original concern.",
+    "alt": "",
+    "lim": "The true count is not documented.",
+    "c": "strong"
+   },
+   {
+    "turn": "T6",
+    "q": "I didn't know you'd said no.",
+    "tag": "uncertainty",
+    "obs": "Rowan says they were unaware of the refusal; part of the turn is inaudible.",
+    "mech": "",
+    "int": "Suggests the requests were not relayed from Rowan.",
+    "alt": "The inaudible part could change the meaning.",
+    "lim": "Partly inaudible.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T7",
+    "q": "I was only trying to look after them.",
+    "tag": "responsibility_shift",
+    "obs": "Jules states a caring purpose and asks “Is that a crime now?”.",
+    "mech": "A good purpose offered in place of an answer about conduct.",
+    "int": "Moves from what happened to why.",
+    "alt": "Jules may be explaining, not excusing.",
+    "lim": "Sincerity of the purpose cannot be judged from text.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T8",
+    "q": "I'm saying I said no and it didn't count.",
+    "tag": "boundary",
+    "obs": "Sam restates the concern in one sentence.",
+    "mech": "",
+    "int": "Sam corrects an exaggerated reading (“crime”) and returns to the point.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T9",
+    "q": "You stayed, though. Nobody locked the door.",
+    "tag": "minimization",
+    "obs": "Jules points to the outcome and the absence of physical force; the transcript adds [laughs].",
+    "mech": "Treats staying as evidence of agreement.",
+    "int": "Compliance after repeated asking is not evidence of willing agreement.",
+    "alt": "Jules may not have understood that the no was firm.",
+    "lim": "[laughs] is an annotator’s mark; tone and intent are unknown.",
+    "c": "strong"
+   },
+   {
+    "turn": "T10",
+    "q": "I stayed because it felt like I didn't have a choice.",
+    "tag": "disclosure",
+    "obs": "Sam explains why they stayed and reports feeling sick the next day.",
+    "mech": "",
+    "int": "Reported distress connected to the event.",
+    "alt": "",
+    "lim": "Reported feelings; no inference about physiology.",
+    "c": "strong"
+   },
+   {
+    "turn": "T11",
+    "q": "you're making me feel like a monster here",
+    "tag": "escalation",
+    "obs": "Jules turns to their own feelings and their role holding things together.",
+    "mech": "Shifts attention from the disclosure to the person responding.",
+    "int": "Resembles the reversal step of DARVO, in one turn.",
+    "alt": "Jules may genuinely feel accused; that feeling is common when a concern is raised.",
+    "lim": "One turn cannot establish a pattern.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T12",
+    "q": "That's not what I —",
+    "tag": "uncertainty",
+    "obs": "Sam is cut off; the next turn is marked [crosstalk].",
+    "mech": "",
+    "int": "Sam does not finish the sentence.",
+    "alt": "Overlap can be cooperative or competitive; text alone can’t tell.",
+    "lim": "No audio to assess overlap.",
+    "c": "tentative"
+   },
+   {
+    "turn": "T13",
+    "q": "Dee said you've been pulling away from us for weeks anyway",
+    "tag": "third_party",
+    "obs": "An absent person’s opinion of Sam is introduced.",
+    "mech": "Second-hand criticism brought in to support Jules’s position.",
+    "int": "A topic change away from Saturday.",
+    "alt": "Jules may see Saturday as part of a wider worry.",
+    "lim": "What Dee said is reported second-hand.",
+    "c": "strong"
+   },
+   {
+    "turn": "T14",
+    "q": "Dee isn't part of this.",
+    "tag": "boundary",
+    "obs": "Sam objects to involving Dee and asks why.",
+    "mech": "",
+    "int": "A boundary about third-party involvement.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T15",
+    "q": "you told me yourself you feel insecure about me and Rowan",
+    "tag": "responsibility_shift",
+    "obs": "Jules cites Sam’s private disclosure.",
+    "mech": "Explains the complaint by a trait of the person complaining.",
+    "int": "Uses private information in a dispute.",
+    "alt": "Jules may be answering Sam’s “why” literally.",
+    "lim": "Whether this was meant to discredit Sam is not established.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T16",
+    "q": "I told you that in private.",
+    "tag": "boundary",
+    "obs": "Sam objects to private information being used.",
+    "mech": "",
+    "int": "",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T17",
+    "q": "We all agreed weekends are for the three of us.",
+    "tag": "pressure",
+    "obs": "Jules invokes a weekend arrangement as agreed by all.",
+    "mech": "An earlier commitment cited for a later, specific situation.",
+    "int": "Treats an arrangement about time together as bearing on a specific no.",
+    "alt": "Jules may be raising a genuine expectation about weekends.",
+    "lim": "What was agreed, and by whom, is disputed.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T18",
+    "q": "Nobody asked me.",
+    "tag": "boundary",
+    "obs": "Sam says the arrangement predates them.",
+    "mech": "",
+    "int": "A pair agreement presented as a group agreement.",
+    "alt": "Sam may have accepted it implicitly when joining.",
+    "lim": "Reported; not otherwise documented.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T19",
+    "q": "That's… fair, actually.",
+    "tag": "acknowledgment",
+    "obs": "A brief acknowledgment, attributed to Rowan with a question mark.",
+    "mech": "",
+    "int": "Possibly Rowan agreeing with Sam’s point.",
+    "alt": "Could be a different speaker.",
+    "lim": "Uncertain attribution.",
+    "c": "tentative"
+   },
+   {
+    "turn": "T20",
+    "q": "And what about last month?",
+    "tag": "topic_change",
+    "obs": "Jules raises a separate grievance and generalises (“You always do this”).",
+    "mech": "“What about you” in reply to a concern.",
+    "int": "A real grievance used as a counter to Sam’s.",
+    "alt": "Jules may feel left out and need this heard too.",
+    "lim": "The grievance itself may be valid.",
+    "c": "strong"
+   },
+   {
+    "turn": "T21",
+    "q": "Okay, that's not fair of me, not always.",
+    "tag": "repair",
+    "obs": "Sam generalises (“You always”) and corrects themself in the same turn.",
+    "mech": "",
+    "int": "Self-correction; the same standard applied to Sam.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T22",
+    "q": "But not like that.",
+    "tag": "acknowledgment",
+    "obs": "Rowan confirms a rough week, says they were glad Sam was there, and rejects staying unwillingly on their account.",
+    "mech": "",
+    "int": "Rowan separates their needs from Sam’s obligations.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T23",
+    "q": "So now I'm the bad guy.",
+    "tag": "escalation",
+    "obs": "Jules characterises Rowan’s statement as casting Jules as the villain.",
+    "mech": "Reframes a statement about needs as an accusation.",
+    "int": "Continues the focus on Jules’s standing.",
+    "alt": "Jules may feel isolated at this point.",
+    "lim": "",
+    "c": "moderate"
+   },
+   {
+    "turn": "T24",
+    "q": "If Sam says no, that's it. I'll say so too.",
+    "tag": "repair",
+    "obs": "Rowan makes a specific commitment and asks not to be spoken for.",
+    "mech": "",
+    "int": "A concrete, checkable repair commitment.",
+    "alt": "",
+    "lim": "A commitment shows intent; only later conduct shows follow-through.",
+    "c": "strong"
+   },
+   {
+    "turn": "T25",
+    "q": "if one of us says no, nobody asks again that night",
+    "tag": "request",
+    "obs": "Sam proposes a simple, general rule.",
+    "mech": "",
+    "int": "Turns the concern into a forward-looking agreement for all three.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T26",
+    "q": "I hear that it felt like pressure to you.",
+    "tag": "acknowledgment",
+    "obs": "Jules acknowledges Sam’s experience and maintains nothing wrong was done.",
+    "mech": "Acknowledges the feeling while not acknowledging the conduct.",
+    "int": "Partial acknowledgment.",
+    "alt": "This may be a genuine first step for Jules.",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T27",
+    "q": "I'm not going to keep debating whether my no counted.",
+    "tag": "refusal",
+    "obs": "Sam stops the debate and states a plan.",
+    "mech": "",
+    "int": "A boundary on the conversation itself.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T28",
+    "q": "Sure. Run off again.",
+    "tag": "minimization",
+    "obs": "Jules characterises Sam leaving as “running off again”.",
+    "mech": "Frames a stated boundary as a habit of avoidance.",
+    "int": "Does not respect the stop as stated.",
+    "alt": "May be frustration at the conversation ending.",
+    "lim": "Tone is not recorded.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T29",
+    "q": "is it okay if we keep talking about this tomorrow?",
+    "tag": "consent_check",
+    "obs": "Rowan checks with Sam and proposes keeping others out.",
+    "mech": "",
+    "int": "A consent check about continuing the conversation.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   }
+  ],
+  "timeline": [
+   [
+    "T1",
+    "request",
+    "Sam asks to talk about Saturday"
+   ],
+   [
+    "T3",
+    "disclosure",
+    "Sam: said no twice, was asked again"
+   ],
+   [
+    "T4",
+    "denial",
+    "Jules: “communication”, not pressure"
+   ],
+   [
+    "T6",
+    "clarification",
+    "Rowan: didn’t know about the no"
+   ],
+   [
+    "T9",
+    "topic_change",
+    "Focus moves to “You stayed”"
+   ],
+   [
+    "T10",
+    "disclosure",
+    "Sam: felt there was no choice"
+   ],
+   [
+    "T11",
+    "escalation",
+    "Jules: “feel like a monster”"
+   ],
+   [
+    "T13",
+    "topic_change",
+    "Dee’s opinion introduced"
+   ],
+   [
+    "T15",
+    "escalation",
+    "Private disclosure raised"
+   ],
+   [
+    "T17",
+    "topic_change",
+    "Weekend rule invoked"
+   ],
+   [
+    "T18",
+    "boundary",
+    "Sam: “Nobody asked me”"
+   ],
+   [
+    "T20",
+    "topic_change",
+    "Older grievance: last month"
+   ],
+   [
+    "T21",
+    "de_escalation",
+    "Sam corrects own generalisation"
+   ],
+   [
+    "T22",
+    "acknowledgment",
+    "Rowan: “not like that”"
+   ],
+   [
+    "T24",
+    "repair",
+    "Rowan: “If Sam says no, that’s it”"
+   ],
+   [
+    "T25",
+    "request",
+    "Sam proposes the rule"
+   ],
+   [
+    "T26",
+    "acknowledgment",
+    "Jules: feeling acknowledged, not conduct"
+   ],
+   [
+    "T27",
+    "boundary",
+    "Sam stops the debate"
+   ],
+   [
+    "T28",
+    "escalation",
+    "“Run off again”"
+   ],
+   [
+    "T29",
+    "de_escalation",
+    "Rowan checks: tomorrow, three only?"
+   ],
+   [
+    "T30",
+    "agreement",
+    "Sam agrees"
+   ]
+  ],
+  "edges": [
+   {
+    "f": "Sam",
+    "t": "Jules",
+    "k": "request",
+    "n": "Asks for the no to be recognised and for a rule going forward.",
+    "c": "strong",
+    "ev": [
+     [
+      "T8",
+      ""
+     ],
+     [
+      "T25",
+      ""
+     ]
+    ]
+   },
+   {
+    "f": "Jules",
+    "t": "Sam",
+    "k": "pressure",
+    "n": "Reported by Sam for Saturday. Jules confirms asking more than once but disputes the label.",
+    "c": "moderate",
+    "ev": [
+     [
+      "T3",
+      "And you kept going."
+     ],
+     [
+      "T4",
+      "Asking twice"
+     ]
+    ]
+   },
+   {
+    "f": "Jules",
+    "t": "Sam",
+    "k": "criticism",
+    "n": "Replies about Sam’s insecurity, pulling away, and last month’s plans.",
+    "c": "strong",
+    "ev": [
+     [
+      "T13",
+      ""
+     ],
+     [
+      "T15",
+      ""
+     ],
+     [
+      "T20",
+      ""
+     ]
+    ]
+   },
+   {
+    "f": "Jules",
+    "t": "Rowan",
+    "k": "defense",
+    "n": "Speaks on behalf of Rowan’s needs; Rowan later declines to be spoken for.",
+    "c": "strong",
+    "ev": [
+     [
+      "T7",
+      "Because Rowan did have a terrible week!"
+     ],
+     [
+      "T24",
+      "I don't need you to speak for me."
+     ]
+    ]
+   },
+   {
+    "f": "Jules",
+    "t": "Dee",
+    "k": "invokes",
+    "n": "Cites Dee’s opinion of Sam. Dee is not present.",
+    "c": "strong",
+    "ev": [
+     [
+      "T13",
+      "Dee said"
+     ]
+    ]
+   },
+   {
+    "f": "Rowan",
+    "t": "Sam",
+    "k": "acknowledgment",
+    "n": "Acknowledges the concern and commits to backing a no.",
+    "c": "strong",
+    "ev": [
+     [
+      "T22",
+      "But not like that."
+     ],
+     [
+      "T24",
+      "If Sam says no, that's it."
+     ]
+    ]
+   },
+   {
+    "f": "Rowan",
+    "t": "Jules",
+    "k": "request",
+    "n": "Asks Jules not to speak for them.",
+    "c": "strong",
+    "ev": [
+     [
+      "T24",
+      "I don't need you to speak for me."
+     ]
+    ]
+   },
+   {
+    "f": "Sam",
+    "t": "Rowan",
+    "k": "acknowledgment",
+    "n": "Thanks Rowan.",
+    "c": "strong",
+    "ev": [
+     [
+      "T25",
+      "Thank you. That's what I needed to hear."
+     ]
+    ]
+   },
+   {
+    "f": "Jules",
+    "t": "Sam",
+    "k": "acknowledgment",
+    "n": "Partial: the feeling, not the conduct.",
+    "c": "strong",
+    "ev": [
+     [
+      "T26",
+      "I hear that it felt like pressure to you."
+     ]
+    ]
+   }
+  ],
+  "agreements": [
+   {
+    "scope": "individual_boundary",
+    "p": [
+     "Sam"
+    ],
+    "t": "Did not want to stay over on Saturday",
+    "st": "reported"
+   },
+   {
+    "scope": "individual_boundary",
+    "p": [
+     "Sam"
+    ],
+    "t": "Not continuing the debate tonight; going home",
+    "st": "stated"
+   },
+   {
+    "scope": "individual_boundary",
+    "p": [
+     "Rowan"
+    ],
+    "t": "Nobody should stay on Rowan’s account unwillingly; Rowan speaks for themself",
+    "st": "stated"
+   },
+   {
+    "scope": "pair_agreement",
+    "p": [
+     "Jules",
+     "Rowan"
+    ],
+    "t": "“Weekends are for the three of us” — made by Jules and Rowan before Sam joined, according to Sam; presented by Jules as agreed by all",
+    "st": "disputed"
+   },
+   {
+    "scope": "group_agreement",
+    "p": [
+     "Sam",
+     "Jules",
+     "Rowan"
+    ],
+    "t": "If one of us says no, nobody asks again that night",
+    "st": "proposed"
+   },
+   {
+    "scope": "group_agreement",
+    "p": [
+     "Sam",
+     "Jules",
+     "Rowan"
+    ],
+    "t": "Continue tomorrow, just the three of us, no one else",
+    "st": "proposed"
+   }
+  ],
+  "triad": [
+   {
+    "k": "two_against_one",
+    "st": "not_supported",
+    "x": "There is no sustained two-against-one pressure on Sam in this conversation. Rowan supports Sam’s point about Saturday and possibly about the weekend arrangement."
+   },
+   {
+    "k": "couple_privilege",
+    "st": "possible",
+    "x": "One arrangement made by Jules and Rowan before Sam joined is presented as everyone’s agreement. This shows one instance, not how decisions are generally made."
+   },
+   {
+    "k": "group_over_individual",
+    "st": "supported",
+    "x": "The weekend arrangement is offered in reply to Sam’s concern about saying no. An arrangement to spend weekends together does not include agreement to stay over on a given night."
+   },
+   {
+    "k": "intimacy_for_other",
+    "st": "possible",
+    "x": "Sam reports being asked to stay over for Rowan’s sake. The transcript does not say whether staying over involved intimacy, and Rowan says they did not want anyone staying for them unwillingly."
+   },
+   {
+    "k": "defending_absent",
+    "st": "not_supported",
+    "x": "No absent person is defended. Dee, who is absent, is cited as a source of criticism rather than defended."
+   },
+   {
+    "k": "private_info_recruiting",
+    "st": "supported",
+    "x": "A private disclosure is used to support Jules’s position in the dispute. Whether it was meant to recruit agreement is not established; that it was used is documented."
+   },
+   {
+    "k": "conflicting_agreements",
+    "st": "supported",
+    "x": "Jules and Sam describe the weekend arrangement differently (everyone’s agreement versus a pre-existing pair agreement)."
+   },
+   {
+    "k": "unequal_exit",
+    "st": "possible",
+    "x": "Sam’s decision to leave is described as “running off again”, while Rowan checks consent for continuing. One comment is not enough to show Sam is less free to leave."
+   }
+  ],
+  "flags": [
+   {
+    "p": "concern",
+    "t": "Asked again after saying no",
+    "x": "Reported for Saturday by Sam. Jules confirms asking more than once but disputes calling it pressure. The night itself is not recorded.",
+    "by": "Jules",
+    "c": "moderate",
+    "ev": [
+     [
+      "T3",
+      "And you kept going."
+     ],
+     [
+      "T4",
+      "Asking twice isn't pressure, that's communication."
+     ]
+    ]
+   },
+   {
+    "p": "concern",
+    "t": "Another partner’s needs used to justify continuing",
+    "x": "Rowan’s week was the reason given for asking again (reported) and is defended as the reason tonight. Rowan says they didn’t want anyone staying for them unwillingly.",
+    "by": "Jules",
+    "c": "strong",
+    "ev": [
+     [
+      "T7",
+      "Because Rowan did have a terrible week!"
+     ],
+     [
+      "T22",
+      "I don't want anyone staying because of me if they don't want to."
+     ]
+    ]
+   },
+   {
+    "p": "concern",
+    "t": "Concern minimised",
+    "x": "“You stayed, though” treats going along as proof it was fine.",
+    "by": "Jules",
+    "c": "moderate",
+    "ev": [
+     [
+      "T9",
+      "You stayed, though. Nobody locked the door."
+     ]
+    ]
+   },
+   {
+    "p": "concern",
+    "t": "Responsibility moved onto Sam",
+    "x": "Replies turn to Sam’s insecurity, Dee’s view of Sam, and an older grievance.",
+    "by": "Jules",
+    "c": "moderate",
+    "ev": [
+     [
+      "T13",
+      ""
+     ],
+     [
+      "T15",
+      ""
+     ],
+     [
+      "T20",
+      ""
+     ]
+    ]
+   },
+   {
+    "p": "concern",
+    "t": "Private disclosure used in the argument",
+    "x": "Something Sam shared in confidence is raised to explain away the complaint.",
+    "by": "Jules",
+    "c": "strong",
+    "ev": [
+     [
+      "T15",
+      ""
+     ],
+     [
+      "T16",
+      "I told you that in private."
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "Rowan acknowledges the impact",
+    "x": "Rowan says “not like that” and that nobody should stay for them unwillingly.",
+    "by": "Rowan",
+    "c": "strong",
+    "ev": [
+     [
+      "T22",
+      "But not like that."
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "Specific repair commitment",
+    "x": "Rowan commits to treating Sam’s no as final and saying so.",
+    "by": "Rowan",
+    "c": "strong",
+    "ev": [
+     [
+      "T24",
+      "If Sam says no, that's it. I'll say so too."
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "Checks consent before continuing",
+    "x": "Rowan asks Sam whether continuing tomorrow is okay and proposes keeping others out.",
+    "by": "Rowan",
+    "c": "strong",
+    "ev": [
+     [
+      "T29",
+      "is it okay if we keep talking about this tomorrow?"
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "Self-correction",
+    "x": "Sam catches their own generalisation and withdraws it.",
+    "by": "Sam",
+    "c": "strong",
+    "ev": [
+     [
+      "T21",
+      "Okay, that's not fair of me, not always."
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "Partial acknowledgment",
+    "x": "Jules acknowledges Sam’s experience while maintaining nothing wrong was done.",
+    "by": "Jules",
+    "c": "moderate",
+    "ev": [
+     [
+      "T26",
+      "I hear that it felt like pressure to you."
+     ]
+    ]
+   }
+  ],
+  "reform": [
+   {
+    "speaker": "Jules",
+    "turn": "T4",
+    "kind": "accountable_reformulation",
+    "text": "I did ask you again after you said no, and I brought up Rowan. I didn’t mean it as pressure, but I can see that it was. I’m sorry.",
+    "note": "Keeps Jules’s point about intent while owning the conduct."
+   },
+   {
+    "speaker": "Jules",
+    "turn": "T20",
+    "kind": "stronger_argument",
+    "text": "Separately from Saturday, I felt left out when you made plans with your sister without telling us. Can we talk about that another time?",
+    "note": "Keeps Jules’s grievance without using it to answer Sam’s concern."
+   },
+   {
+    "speaker": "Jules",
+    "turn": "T17",
+    "kind": "stronger_argument",
+    "text": "When you joined, I understood weekends as something we all shared. Can we check whether we actually agree on that?",
+    "note": "Turns a disputed claim into a question."
+   },
+   {
+    "speaker": "Sam",
+    "turn": "T21",
+    "kind": "stronger_argument",
+    "text": "When I raise something, I’d like us to stay on it before we move to other things.",
+    "note": "Replaces “you always” with a specific, checkable request."
+   }
+  ],
+  "playbook": [
+   {
+    "g": "boundary",
+    "ap": "direct_boundary",
+    "f": "Sam’s no was met with further requests (reported; partly confirmed by Jules).",
+    "s": "When I say no, I need that to be the end of it for that night. I’m not asking you to agree it was pressure. I’m telling you what I need from now on.",
+    "fu": "Can you agree to that?",
+    "br": [
+     {
+      "if_they": "say it wasn’t pressure",
+      "you_could": "We see it differently. I’m not asking you to agree on that, just on what happens next time."
+     },
+     {
+      "if_they": "agree",
+      "you_could": "Thank you. That’s what I needed."
+     },
+     {
+      "if_they": "bring up another issue",
+      "you_could": "That matters too. Let’s talk about it separately. I want to finish this first."
+     }
+    ],
+    "stop": "If the no is argued with again, you can end the conversation. Your boundary doesn’t depend on their agreement."
+   },
+   {
+    "g": "clarify",
+    "ap": "reduce_third_party",
+    "f": "Rowan’s needs and Dee’s view were brought into the disagreement.",
+    "s": "I’d like us to keep this between the three of us, and let each person speak for themselves, including Rowan.",
+    "fu": "Can we agree not to bring other people’s opinions about us into our conversations?",
+    "br": [
+     {
+      "if_they": "say they need someone to talk to",
+      "you_could": "That’s fair. I’m asking that it not be used against me in our conversations."
+     },
+     {
+      "if_they": "refuse",
+      "you_could": "Then I’ll be more careful about what I share. That’s my choice to make."
+     }
+    ],
+    "stop": "You can’t control who someone talks to; you can decide what you share."
+   },
+   {
+    "g": "repair",
+    "ap": "repair_invitation",
+    "f": "Rowan made a specific commitment.",
+    "s": "What you said tonight, “if Sam says no, that’s it”, meant a lot. Can we make that a rule for all three of us?",
+    "fu": "What would help us remember it in the moment?",
+    "br": [
+     {
+      "if_they": "agree",
+      "you_could": "Let’s say it out loud with Jules tomorrow, so we’re all on the same page."
+     },
+     {
+      "if_they": "hesitate",
+      "you_could": "What part of it doesn’t sit right with you?"
+     }
+    ],
+    "stop": "A commitment is only as good as what happens next time. Watch for follow-through, not just words."
+   },
+   {
+    "g": "de_escalate",
+    "ap": "tactical_empathy",
+    "f": "Jules described feeling like “a monster” and like the one holding everything together.",
+    "s": "It sounds like you’ve been carrying a lot for the three of us, and this felt like an accusation.",
+    "fu": "What would help you hear my concern without feeling attacked?",
+    "br": [
+     {
+      "if_they": "soften",
+      "you_could": "Thank you. I’m not trying to make you the bad guy. I need my no to count."
+     },
+     {
+      "if_they": "argue again about whether it was pressure",
+      "you_could": "I’m going to stop here. We can pick this up when we’re both calmer."
+     }
+    ],
+    "stop": "Optional. You don’t have to soothe anyone before your no counts. Stop if empathy is met with more argument."
+   },
+   {
+    "g": "firm_rebuttal",
+    "ap": "firm_rebuttal",
+    "f": "Jules argued that no force means no pressure, and that staying means it was fine.",
+    "s": "You didn’t force me. I’m not saying you did. I said no, and you asked again and brought up Rowan. Both of those things are true. Staying doesn’t mean my no didn’t count.",
+    "fu": "",
+    "br": [
+     {
+      "if_they": "repeat that it was communication",
+      "you_could": "We’re not going to agree on the word. I’ve told you what I need."
+     }
+    ],
+    "stop": "A rebuttal can correct the record. It can’t make someone agree. Don’t escalate to win."
+   },
+   {
+    "g": "understand",
+    "ap": "intent_vs_conduct",
+    "f": "Jules’s good intention was offered in place of an answer about conduct.",
+    "s": "I believe you were trying to look after Rowan. And the way it happened still didn’t respect my no.",
+    "fu": "",
+    "br": [
+     {
+      "if_they": "say “so I can’t care about Rowan?”",
+      "you_could": "You can. Caring about Rowan isn’t the issue. Asking me again after a no is."
+     }
+    ],
+    "stop": "Separating intent from conduct is for your clarity. It doesn’t require them to agree."
+   },
+   {
+    "g": "persuade",
+    "ap": "principled_negotiation",
+    "f": "The weekend arrangement is disputed.",
+    "s": "Let’s look at weekends as something we decide together now. What does each of us actually want from them?",
+    "fu": "Could we try it for a month and check in?",
+    "br": [
+     {
+      "if_they": "say it was already agreed",
+      "you_could": "Maybe it was for you two. I wasn’t part of it, so I’d like us to agree it again, all three of us."
+     }
+    ],
+    "stop": "This is for logistics, not consent. A schedule never decides whether you say yes to something on a given night."
+   },
+   {
+    "g": "disengage",
+    "ap": "disengagement",
+    "f": "The debate about whether the no counted was going in circles.",
+    "s": "I’m going to leave this here for tonight. I’ll text tomorrow.",
+    "fu": "",
+    "br": [
+     {
+      "if_they": "push to keep going",
+      "you_could": "I’ve said I’m done for tonight. We’ll talk tomorrow."
+     }
+    ],
+    "stop": "Leaving a conversation is always an option. If you feel unsafe at any point, leave and contact someone you trust or a local support service."
+   }
+  ],
+  "unknowns": [
+   "What exactly happened on Saturday, including how many times Sam was asked.",
+   "Whether Jules accepts the proposed rule.",
+   "What Dee said, when, and why Jules discussed the relationship with Dee.",
+   "Whether Sam ever agreed to the weekend arrangement.",
+   "Who said “That’s… fair, actually” at 01:38.",
+   "Tone of voice throughout; the [laughs] and [crosstalk] marks can’t be checked without audio."
+  ],
+  "decoder": [
+   {
+    "turn": "T4",
+    "q": "Asking twice isn't pressure, that's communication.",
+    "s": "Jules",
+    "mv": "reframe",
+    "does": "Renames the conduct so it sounds fine. If it’s “communication”, there’s nothing to answer for.",
+    "un": "Whether asking again after a no respected that no.",
+    "fair": "Jules may honestly think of asking again as checking in, not pushing.",
+    "c": "strong"
+   },
+   {
+    "turn": "T7",
+    "q": "I was only trying to look after them.",
+    "s": "Jules",
+    "mv": "intent_for_conduct",
+    "does": "Swaps the question “what did you do?” for “why did you do it?”. A good reason is offered as if it settles the concern.",
+    "un": "Whether looking after Rowan was a reason to keep asking Sam after a no.",
+    "fair": "Jules may be worried about Rowan and want that worry seen.",
+    "c": "strong"
+   },
+   {
+    "turn": "T9",
+    "q": "You stayed, though. Nobody locked the door.",
+    "s": "Jules",
+    "mv": "minimization",
+    "does": "Points at the outcome and the lack of physical force, as if staying proves it was fine.",
+    "un": "Why Sam stayed, and whether their no was respected before that.",
+    "fair": "Jules may not have realised Sam’s no was firm.",
+    "c": "strong"
+   },
+   {
+    "turn": "T11",
+    "q": "Honestly, you're making me feel like a monster here.",
+    "s": "Jules",
+    "mv": "reframe",
+    "does": "Moves the spotlight from Sam’s experience to Jules’s hurt. Now Sam is the one causing harm.",
+    "un": "Sam’s disclosure, made in the turn just before, that they felt they had no choice.",
+    "fair": "Feeling accused is painful; Jules may be saying that, not trying to flip the roles.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T13",
+    "q": "Dee said you've been pulling away from us for weeks anyway.",
+    "s": "Jules",
+    "mv": "third_party_appeal",
+    "does": "Brings in an absent person’s opinion to cast doubt on Sam, mid-sentence of Sam’s reply.",
+    "un": "Anything about Saturday.",
+    "fair": "Jules may be worried about the relationship more broadly.",
+    "c": "strong"
+   },
+   {
+    "turn": "T15",
+    "q": "Because you told me yourself you feel insecure about me and Rowan.",
+    "s": "Jules",
+    "mv": "private_information",
+    "does": "Uses something Sam shared in confidence to explain away the complaint.",
+    "un": "Why Dee is involved, and whether Sam’s no was respected.",
+    "fair": "Jules may be literally answering “why talk to Dee?”.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T17",
+    "q": "We all agreed weekends are for the three of us. You knew that when you joined.",
+    "s": "Jules",
+    "mv": "rule_invoked",
+    "does": "Cites a group rule as if it covers this night, and says Sam signed up for it by joining.",
+    "un": "Whether Sam agreed to the rule, and whether any rule overrides a no.",
+    "fair": "Jules may value weekends together and feel that’s being dropped.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T20",
+    "q": "And what about last month? You made plans with your sister without telling either of us. You always do this.",
+    "s": "Jules",
+    "mv": "blame_shift",
+    "does": "Answers a concern with a counter-complaint, then generalises it (“always”).",
+    "un": "Saturday. The counter-complaint may be fair, but it’s a separate conversation.",
+    "fair": "Jules may feel left out of decisions and need that heard.",
+    "c": "strong"
+   },
+   {
+    "turn": "T26",
+    "q": "I hear that it felt like pressure to you. But I still don't think I did anything wrong.",
+    "s": "Jules",
+    "mv": "non_answer",
+    "does": "Acknowledges Sam’s feeling but not Jules’s conduct, so the problem stays located in how Sam felt.",
+    "un": "Whether Jules will stop asking after a no, which is the rule Sam just proposed.",
+    "fair": "This may be a real first step for Jules.",
+    "c": "strong"
+   },
+   {
+    "turn": "T28",
+    "q": "Sure. Run off again.",
+    "s": "Jules",
+    "mv": "minimization",
+    "does": "Turns a stated boundary (“I’m going home tonight”) into a character flaw.",
+    "un": "Sam’s plan to continue tomorrow.",
+    "fair": "Frustration at the conversation ending unresolved.",
+    "c": "moderate"
+   }
+  ]
+ },
+ "couple": {
+  "title": "After the dinner (fictional couple)",
+  "turns": [
+   [
+    "T1",
+    "Morgan",
+    "14/03/2026, 21:02",
+    "Can we talk about tonight? Not a fight. I just need to say something."
+   ],
+   [
+    "T2",
+    "Alex",
+    "14/03/2026, 21:03",
+    "Of course. I'm listening."
+   ],
+   [
+    "T3",
+    "Morgan",
+    "14/03/2026, 21:05",
+    "At dinner you told Priya and Dev about my diagnosis. I hadn't told anyone outside family yet. I wanted to be the one who decided who knows."
+   ],
+   [
+    "T4",
+    "Alex",
+    "14/03/2026, 21:06",
+    "Oh. It was just Priya and Dev though, they'd never say anything."
+   ],
+   [
+    "T5",
+    "Alex",
+    "14/03/2026, 21:08",
+    "Sorry, that came out wrong. Who I told isn't the point. You hadn't agreed to it, and I did it anyway."
+   ],
+   [
+    "T6",
+    "Morgan",
+    "14/03/2026, 21:09",
+    "Thank you. Yes. That's the part."
+   ],
+   [
+    "T7",
+    "Alex",
+    "14/03/2026, 21:11",
+    "I'm sorry. I shared something private about your health without asking you. That was your news to tell, not mine."
+   ],
+   [
+    "T8",
+    "Morgan",
+    "14/03/2026, 21:12",
+    "Can I ask what you actually said? I keep imagining it."
+   ],
+   [
+    "T9",
+    "Alex",
+    "14/03/2026, 21:14",
+    "When you went to the bathroom, Dev asked why you weren't drinking. I said you'd been diagnosed with epilepsy in January and you're adjusting to new meds. That's all. Nothing about the seizure at work."
+   ],
+   [
+    "T10",
+    "Morgan",
+    "14/03/2026, 21:15",
+    "Okay. That helps a bit, knowing exactly."
+   ],
+   [
+    "T11",
+    "Alex",
+    "14/03/2026, 21:17",
+    "I think I panicked when Dev asked and wanted to explain for you. That's a reason, not an excuse. I should have said \"ask Morgan\" or nothing."
+   ],
+   [
+    "T12",
+    "Morgan",
+    "14/03/2026, 21:18",
+    "I know you meant well. It still felt like it was taken out of my hands."
+   ],
+   [
+    "T13",
+    "Alex",
+    "14/03/2026, 21:20",
+    "That makes sense. Going forward I won't share anything about your health with anyone unless you've said it's okay. If I'm not sure, I'll ask you first."
+   ],
+   [
+    "T14",
+    "Alex",
+    "14/03/2026, 21:21",
+    "Do you want me to message Priya and Dev and ask them to keep it to themselves? Or would you rather handle it? Your call."
+   ],
+   [
+    "T15",
+    "Morgan",
+    "14/03/2026, 21:23",
+    "Let me think about it. I might tell them myself tomorrow."
+   ],
+   [
+    "T16",
+    "Alex",
+    "14/03/2026, 21:24",
+    "Okay. Whatever you decide, I'll back you."
+   ],
+   [
+    "T17",
+    "Morgan",
+    "14/03/2026, 21:25",
+    "I'm still upset. This doesn't fix it tonight. But I feel like you actually heard me."
+   ],
+   [
+    "T18",
+    "Alex",
+    "14/03/2026, 21:26",
+    "You don't have to be okay tonight. I'm glad you told me."
+   ],
+   [
+    "T19",
+    "Morgan",
+    "14/03/2026, 21:27",
+    "Me too. Night x"
+   ]
+  ],
+  "central": "After one minimising first reply, Alex named what they did, apologised, committed to asking first and left the next step with Morgan, so the concern is addressed even though the hurt is not resolved tonight. Support is strong for what was written; the dinner itself is reported, not recorded.",
+  "core": [
+   [
+    "origin",
+    "Morgan asks to talk “not a fight”, then names one specific event: Alex told Priya and Dev about Morgan’s diagnosis at dinner.",
+    "strong"
+   ],
+   [
+    "wants",
+    "Morgan wants to decide who learns about their health, to know exactly what was said, and time to decide what to do about the friends. Alex wants to put it right and offers to do whatever Morgan prefers.",
+    "strong"
+   ],
+   [
+    "claims",
+    "There is no real disagreement about the facts. Alex’s first reply claims the disclosure mattered less because the friends are discreet; Alex withdraws that claim in the next message. Alex also offers a reason (panic when Dev asked) and says it is not an excuse.",
+    "strong"
+   ],
+   [
+    "same_question",
+    "After one false start, yes. Alex’s first reply answers whether the information will spread; Morgan was asking about who gets to decide. From T5 on, every reply from Alex is about Morgan’s actual question.",
+    "strong"
+   ],
+   [
+    "refusals",
+    "No one refuses anything. Morgan declines to decide tonight about contacting the friends, and Alex accepts that without pressing.",
+    "strong"
+   ],
+   [
+    "turning_points",
+    "T5, where Alex withdraws the minimising reply without being asked to. T9, where a specific account replaces Morgan’s imagining. T13, where the apology becomes a concrete commitment.",
+    "strong"
+   ],
+   [
+    "resolution",
+    "Acknowledged: fully, with the conduct named. Repaired: a specific rule is offered and the next step is left with Morgan. Unresolved: Morgan’s hurt, which Morgan says is still there, and whether the friends will be asked to keep it private.",
+    "strong"
+   ],
+   [
+    "alternatives",
+    "Alex names one: saying “ask Morgan”, or nothing, when Dev asked. The messages do not discuss other options for the dinner itself.",
+    "moderate"
+   ],
+   [
+    "responses",
+    "Apart from T4, Alex’s replies are direct, specific and do not ask Morgan to feel better. Morgan acknowledges each step without saying everything is fine.",
+    "strong"
+   ]
+  ],
+  "findings": [
+   {
+    "id": "F1",
+    "t": "The concern was answered, not redirected",
+    "s": "Alex names the conduct in their own words: Morgan hadn’t agreed, Alex did it anyway, and it was Morgan’s news to tell. This is the question Morgan asked, answered directly.",
+    "b": "documented",
+    "c": "strong",
+    "ev": [
+     [
+      "T5",
+      "You hadn't agreed to it, and I did it anyway."
+     ],
+     [
+      "T7",
+      "I shared something private about your health without asking you."
+     ]
+    ]
+   },
+   {
+    "id": "F2",
+    "t": "One minimising reply, corrected within two minutes",
+    "s": "“It was just Priya and Dev though” makes the issue about the size of the audience rather than consent. Alex withdraws it in the next message, before Morgan objects. The correction matters, and it does not mean the first reply wasn’t said.",
+    "b": "documented",
+    "c": "strong",
+    "ev": [
+     [
+      "T4",
+      "It was just Priya and Dev though"
+     ],
+     [
+      "T5",
+      "Sorry, that came out wrong."
+     ]
+    ]
+   },
+   {
+    "id": "F3",
+    "t": "A specific account replaced guesswork",
+    "s": "Morgan asks what was said because they keep imagining it. Alex gives the circumstances, the exact content and what was not said. Morgan says knowing exactly helps.",
+    "b": "documented",
+    "c": "strong",
+    "ev": [
+     [
+      "T8",
+      "I keep imagining it."
+     ],
+     [
+      "T9",
+      "That's all. Nothing about the seizure at work."
+     ],
+     [
+      "T10",
+      "That helps a bit, knowing exactly."
+     ]
+    ]
+   },
+   {
+    "id": "F4",
+    "t": "A reason given without being used as an excuse",
+    "s": "Alex explains they panicked when Dev asked, then says outright that this is a reason, not an excuse, and names what they should have said instead. The explanation does not reduce Alex’s responsibility.",
+    "b": "interpretation",
+    "c": "moderate",
+    "ev": [
+     [
+      "T11",
+      "That's a reason, not an excuse. I should have said \"ask Morgan\" or nothing."
+     ]
+    ]
+   },
+   {
+    "id": "F5",
+    "t": "A specific commitment, and the next step left with Morgan",
+    "s": "Alex commits to a rule with a clear test (Morgan’s okay) and a fallback (ask first if unsure). Alex then offers two options for the friends and leaves the choice with Morgan, and accepts Morgan’s wish to wait.",
+    "b": "documented",
+    "c": "strong",
+    "ev": [
+     [
+      "T13",
+      "I won't share anything about your health with anyone unless you've said it's okay."
+     ],
+     [
+      "T14",
+      "Your call."
+     ],
+     [
+      "T16",
+      "Whatever you decide, I'll back you."
+     ]
+    ]
+   },
+   {
+    "id": "F6",
+    "t": "The repair did not erase the hurt, and nobody claimed it did",
+    "s": "Morgan says they are still upset and that this doesn’t fix it tonight. Alex does not ask Morgan to feel better. A good repair and lingering hurt can both be true.",
+    "b": "documented",
+    "c": "strong",
+    "ev": [
+     [
+      "T17",
+      "I'm still upset. This doesn't fix it tonight."
+     ],
+     [
+      "T18",
+      "You don't have to be okay tonight."
+     ]
+    ]
+   }
+  ],
+  "ann": [
+   {
+    "turn": "T1",
+    "q": "Not a fight.",
+    "tag": "request",
+    "obs": "Morgan asks to talk and says in advance that it is not a fight.",
+    "mech": "Framing a hard conversation before it starts can lower defensiveness on both sides.",
+    "int": "Morgan signals that they want to be heard, not to win.",
+    "alt": "It may also reflect worry about how Alex will react.",
+    "lim": "Text carries no tone; the intention behind the framing is not shown.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T2",
+    "q": "Of course. I'm listening.",
+    "tag": "acknowledgment",
+    "obs": "Alex agrees to talk straight away.",
+    "mech": "",
+    "int": "Alex makes room for the conversation without asking what it is about first.",
+    "alt": "A routine reply that does not show how ready Alex actually is.",
+    "lim": "One short message.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T3",
+    "q": "At dinner you told Priya and Dev about my diagnosis.",
+    "tag": "disclosure",
+    "obs": "Morgan names a specific event: who, where and what.",
+    "mech": "",
+    "int": "A concrete concern, stated without accusation or labels.",
+    "alt": "",
+    "lim": "The dinner itself is reported here, not recorded.",
+    "c": "strong"
+   },
+   {
+    "turn": "T3",
+    "q": "I wanted to be the one who decided who knows.",
+    "tag": "boundary",
+    "obs": "Morgan states what they wanted: control over who learns about their health.",
+    "mech": "",
+    "int": "A boundary about personal information. It does not need to be argued for to be valid.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T4",
+    "q": "It was just Priya and Dev though, they'd never say anything.",
+    "tag": "minimization",
+    "obs": "“Just” reduces the disclosure to the size of the audience; “they’d never say anything” shifts the question to whether the information will spread.",
+    "mech": "Answering a different, easier question than the one asked can make a concern seem smaller than it is.",
+    "int": "The reply sidesteps consent, which was Morgan’s point.",
+    "alt": "A reflexive attempt to reassure Morgan that the damage is limited.",
+    "lim": "One message, withdrawn two minutes later. No pattern can be drawn from it.",
+    "c": "strong"
+   },
+   {
+    "turn": "T5",
+    "q": "Sorry, that came out wrong. Who I told isn't the point. You hadn't agreed to it, and I did it anyway.",
+    "tag": "repair",
+    "obs": "Alex withdraws the previous reply and restates the issue as consent.",
+    "mech": "Self-initiated repair: the speaker fixes their own reply before the listener has to.",
+    "int": "Alex has understood what Morgan was actually raising.",
+    "alt": "Alex may have anticipated Morgan’s objection. Either way, the correction is on the record.",
+    "lim": "The messages cannot show what prompted the correction.",
+    "c": "strong"
+   },
+   {
+    "turn": "T6",
+    "q": "That's the part.",
+    "tag": "acknowledgment",
+    "obs": "Morgan confirms that Alex has named the issue.",
+    "mech": "",
+    "int": "The conversation is now about the same question for both of them.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T7",
+    "q": "I shared something private about your health without asking you. That was your news to tell, not mine.",
+    "tag": "acknowledgment",
+    "obs": "An apology that names the conduct and whose information it was.",
+    "mech": "Naming the specific act makes an apology checkable, unlike “sorry you feel that way”.",
+    "int": "Accountable acknowledgment.",
+    "alt": "",
+    "lim": "Words cannot show what Alex will do next time.",
+    "c": "strong"
+   },
+   {
+    "turn": "T8",
+    "q": "Can I ask what you actually said? I keep imagining it.",
+    "tag": "question",
+    "obs": "Morgan asks for the exact content and explains why.",
+    "mech": "",
+    "int": "Not knowing what was said is part of the hurt.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T9",
+    "q": "I said you'd been diagnosed with epilepsy in January and you're adjusting to new meds. That's all.",
+    "tag": "direct_answer",
+    "obs": "Alex gives the circumstances, the words used and what was not said.",
+    "mech": "",
+    "int": "A direct, specific answer to the question asked.",
+    "alt": "",
+    "lim": "Whether this is the complete account cannot be checked from the messages.",
+    "c": "strong"
+   },
+   {
+    "turn": "T10",
+    "q": "That helps a bit, knowing exactly.",
+    "tag": "de_escalation",
+    "obs": "Morgan says the specific account helps “a bit”.",
+    "mech": "",
+    "int": "Specific information reduced some uncertainty, without resolving the hurt.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T11",
+    "q": "That's a reason, not an excuse.",
+    "tag": "repair",
+    "obs": "Alex offers a reason (panic when Dev asked), separates it from an excuse, and names a better response.",
+    "mech": "Keeping intent and conduct apart avoids using good intentions to cancel out the effect.",
+    "int": "The explanation adds understanding without reducing responsibility.",
+    "alt": "Some listeners might still hear any reason as an excuse; Morgan does not.",
+    "lim": "Alex’s state of mind at dinner is self-reported.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T12",
+    "q": "It still felt like it was taken out of my hands.",
+    "tag": "disclosure",
+    "obs": "Morgan accepts Alex meant well and says the impact stands.",
+    "mech": "",
+    "int": "Morgan keeps intent and impact separate too.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T13",
+    "q": "Going forward I won't share anything about your health with anyone unless you've said it's okay. If I'm not sure, I'll ask you first.",
+    "tag": "repair",
+    "obs": "A specific future rule with a clear test and a fallback.",
+    "mech": "Specific commitments can be checked later; general ones (“I’ll do better”) cannot.",
+    "int": "The apology is turned into a concrete change.",
+    "alt": "",
+    "lim": "Whether it is kept can only be shown over time.",
+    "c": "strong"
+   },
+   {
+    "turn": "T14",
+    "q": "Or would you rather handle it? Your call.",
+    "tag": "consent_check",
+    "obs": "Alex offers two options and leaves the choice with Morgan.",
+    "mech": "",
+    "int": "Decision-making about Morgan’s information is handed back to Morgan.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T15",
+    "q": "Let me think about it.",
+    "tag": "uncertainty",
+    "obs": "Morgan does not decide tonight.",
+    "mech": "",
+    "int": "Morgan takes time, and that is accepted.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T16",
+    "q": "Whatever you decide, I'll back you.",
+    "tag": "acknowledgment",
+    "obs": "Alex accepts the wait without pressing for an answer.",
+    "mech": "",
+    "int": "Respects Morgan’s pace.",
+    "alt": "",
+    "lim": "“Back you” is not specific about what Alex would do.",
+    "c": "moderate"
+   },
+   {
+    "turn": "T17",
+    "q": "I'm still upset. This doesn't fix it tonight.",
+    "tag": "disclosure",
+    "obs": "Morgan says the hurt remains.",
+    "mech": "",
+    "int": "A good conversation does not have to end in being fine.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   },
+   {
+    "turn": "T17",
+    "q": "I feel like you actually heard me.",
+    "tag": "acknowledgment",
+    "obs": "Morgan says they feel heard.",
+    "mech": "",
+    "int": "The acknowledgment landed.",
+    "alt": "",
+    "lim": "Feeling heard is not the same as agreeing to the rule at T13.",
+    "c": "strong"
+   },
+   {
+    "turn": "T18",
+    "q": "You don't have to be okay tonight.",
+    "tag": "de_escalation",
+    "obs": "Alex does not ask for forgiveness or for Morgan to feel better.",
+    "mech": "Removing pressure to resolve quickly lets the hurt be acknowledged rather than closed.",
+    "int": "Repair without a deadline.",
+    "alt": "",
+    "lim": "",
+    "c": "strong"
+   }
+  ],
+  "timeline": [
+   [
+    "T1",
+    "request",
+    "Morgan asks to talk, “not a fight”"
+   ],
+   [
+    "T3",
+    "disclosure",
+    "Morgan names the dinner disclosure and the boundary"
+   ],
+   [
+    "T4",
+    "response",
+    "Alex minimises: “just Priya and Dev”"
+   ],
+   [
+    "T5",
+    "repair",
+    "Alex withdraws it and names the consent issue"
+   ],
+   [
+    "T7",
+    "acknowledgment",
+    "Apology that names the conduct"
+   ],
+   [
+    "T8",
+    "request",
+    "Morgan asks exactly what was said"
+   ],
+   [
+    "T9",
+    "clarification",
+    "Alex gives a specific account"
+   ],
+   [
+    "T11",
+    "clarification",
+    "A reason, “not an excuse”"
+   ],
+   [
+    "T12",
+    "disclosure",
+    "Morgan: it felt taken out of my hands"
+   ],
+   [
+    "T13",
+    "repair",
+    "Alex commits to asking first"
+   ],
+   [
+    "T14",
+    "request",
+    "Alex leaves the next step with Morgan"
+   ],
+   [
+    "T17",
+    "disclosure",
+    "Still upset, but feels heard"
+   ],
+   [
+    "T18",
+    "de_escalation",
+    "“You don’t have to be okay tonight”"
+   ]
+  ],
+  "edges": [
+   {
+    "f": "Morgan",
+    "t": "Alex",
+    "k": "disclosure",
+    "n": "Names the hurt and the boundary.",
+    "c": "strong",
+    "ev": [
+     [
+      "T3",
+      ""
+     ]
+    ]
+   },
+   {
+    "f": "Alex",
+    "t": "Morgan",
+    "k": "acknowledgment",
+    "n": "Names the conduct and apologises.",
+    "c": "strong",
+    "ev": [
+     [
+      "T5",
+      ""
+     ],
+     [
+      "T7",
+      ""
+     ]
+    ]
+   },
+   {
+    "f": "Morgan",
+    "t": "Alex",
+    "k": "request",
+    "n": "Asks exactly what was said.",
+    "c": "strong",
+    "ev": [
+     [
+      "T8",
+      ""
+     ]
+    ]
+   },
+   {
+    "f": "Alex",
+    "t": "Morgan",
+    "k": "support",
+    "n": "Offers options and backs Morgan’s decision.",
+    "c": "strong",
+    "ev": [
+     [
+      "T14",
+      ""
+     ],
+     [
+      "T16",
+      ""
+     ]
+    ]
+   },
+   {
+    "f": "Morgan",
+    "t": "Alex",
+    "k": "acknowledgment",
+    "n": "Confirms feeling heard, while still upset.",
+    "c": "strong",
+    "ev": [
+     [
+      "T6",
+      ""
+     ],
+     [
+      "T17",
+      ""
+     ]
+    ]
+   },
+   {
+    "f": "Alex",
+    "t": "Dev",
+    "k": "disclosure",
+    "n": "Reported: Alex told Dev about the diagnosis when Dev asked.",
+    "c": "strong",
+    "ev": [
+     [
+      "T9",
+      "Dev asked why you weren't drinking."
+     ]
+    ]
+   },
+   {
+    "f": "Alex",
+    "t": "Priya",
+    "k": "disclosure",
+    "n": "Reported: Priya was also told at the same dinner.",
+    "c": "moderate",
+    "ev": [
+     [
+      "T3",
+      "you told Priya and Dev about my diagnosis"
+     ]
+    ]
+   },
+   {
+    "f": "Alex",
+    "t": "Priya",
+    "k": "defense",
+    "n": "Briefly vouches for both friends’ discretion; withdrawn at T5.",
+    "c": "strong",
+    "ev": [
+     [
+      "T4",
+      "they'd never say anything"
+     ]
+    ]
+   }
+  ],
+  "agreements": [
+   {
+    "scope": "individual_boundary",
+    "p": [
+     "Morgan"
+    ],
+    "t": "Morgan decides who learns about their health.",
+    "st": "stated"
+   },
+   {
+    "scope": "pair_agreement",
+    "p": [
+     "Alex",
+     "Morgan"
+    ],
+    "t": "Alex will not share anything about Morgan’s health without Morgan’s okay; if unsure, Alex asks first.",
+    "st": "proposed"
+   },
+   {
+    "scope": "individual_boundary",
+    "p": [
+     "Morgan"
+    ],
+    "t": "Morgan decides whether, and how, Priya and Dev are asked to keep it private.",
+    "st": "stated"
+   }
+  ],
+  "triad": [
+   {
+    "k": "two_against_one",
+    "st": "not_applicable",
+    "x": "Two-person conversation."
+   },
+   {
+    "k": "couple_privilege",
+    "st": "not_applicable",
+    "x": "Two-person relationship."
+   },
+   {
+    "k": "group_over_individual",
+    "st": "not_applicable",
+    "x": "No group arrangement is discussed."
+   },
+   {
+    "k": "intimacy_for_other",
+    "st": "not_applicable",
+    "x": "Not relevant to this conversation."
+   },
+   {
+    "k": "defending_absent",
+    "st": "not_supported",
+    "x": "Alex briefly vouches for Priya and Dev (T4) but withdraws it in the next message and does not use them against Morgan’s concern."
+   },
+   {
+    "k": "private_info_recruiting",
+    "st": "not_supported",
+    "x": "Private information did reach third parties, which is Morgan’s concern. Nothing suggests it was used to bring them onto a side."
+   },
+   {
+    "k": "conflicting_agreements",
+    "st": "not_supported",
+    "x": "No competing agreements are mentioned."
+   },
+   {
+    "k": "unequal_exit",
+    "st": "not_applicable",
+    "x": "Not relevant to this conversation."
+   }
+  ],
+  "flags": [
+   {
+    "p": "concern",
+    "t": "Private health information shared without consent",
+    "x": "Reported by Morgan and confirmed by Alex. Sharing someone’s diagnosis without their agreement is a real breach of trust, whatever the intention. The good repair that follows does not undo it.",
+    "by": "Alex",
+    "c": "strong",
+    "ev": [
+     [
+      "T3",
+      "you told Priya and Dev about my diagnosis"
+     ],
+     [
+      "T9",
+      "I said you'd been diagnosed with epilepsy in January"
+     ]
+    ]
+   },
+   {
+    "p": "concern",
+    "t": "Brief minimising reply",
+    "x": "“Just Priya and Dev” makes the issue about audience size, not consent. It was withdrawn in the next message, and that correction does not erase that it was said.",
+    "by": "Alex",
+    "c": "strong",
+    "ev": [
+     [
+      "T4",
+      "It was just Priya and Dev though"
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "Corrects their own reply, unprompted",
+    "x": "Alex takes back the minimising reply before Morgan objects and restates the real issue.",
+    "by": "Alex",
+    "c": "strong",
+    "ev": [
+     [
+      "T5",
+      "Sorry, that came out wrong. Who I told isn't the point."
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "Names the conduct, not just the feeling",
+    "x": "The apology says what Alex did and whose information it was, rather than “sorry you’re upset”.",
+    "by": "Alex",
+    "c": "strong",
+    "ev": [
+     [
+      "T7",
+      "I shared something private about your health without asking you."
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "Answers the question asked, in detail",
+    "x": "Gives the circumstances, the words used and what was not said.",
+    "by": "Alex",
+    "c": "strong",
+    "ev": [
+     [
+      "T9",
+      "That's all. Nothing about the seizure at work."
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "Specific, checkable commitment",
+    "x": "A rule with a clear test (Morgan’s okay) and a fallback (ask first).",
+    "by": "Alex",
+    "c": "strong",
+    "ev": [
+     [
+      "T13",
+      "If I'm not sure, I'll ask you first."
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "Leaves the next step with Morgan",
+    "x": "Offers options, accepts Morgan’s wish to wait, and does not press.",
+    "by": "Alex",
+    "c": "strong",
+    "ev": [
+     [
+      "T14",
+      "Your call."
+     ],
+     [
+      "T16",
+      "Whatever you decide, I'll back you."
+     ]
+    ]
+   },
+   {
+    "p": "positive",
+    "t": "No deadline on forgiveness",
+    "x": "Alex does not ask Morgan to feel better or to say it is fine.",
+    "by": "Alex",
+    "c": "strong",
+    "ev": [
+     [
+      "T18",
+      "You don't have to be okay tonight."
+     ]
+    ]
+   }
+  ],
+  "reform": [
+   {
+    "speaker": "Alex",
+    "turn": "T4",
+    "kind": "accountable_reformulation",
+    "text": "You’re right. You hadn’t said I could share that, and I did. I’m sorry.",
+    "note": "Generated example. Alex gets to almost exactly this at T5 without help."
+   },
+   {
+    "speaker": "Morgan",
+    "turn": "T3",
+    "kind": "stronger_argument",
+    "text": "Please don’t share anything about my health without asking me first.",
+    "note": "Generated example. Morgan doesn’t need it here, because Alex offers the rule at T13, but it shows how a hurt can become a request the other person can say yes to."
+   }
+  ],
+  "playbook": [
+   {
+    "g": "repair",
+    "ap": "repair_invitation",
+    "f": "Alex has acknowledged the conduct and offered a rule. What remains is trust, which is rebuilt by the rule being kept.",
+    "s": "Thank you for hearing me last night. I’d like us to keep the rule you suggested: anything about my health is mine to share. Can we both agree to that?",
+    "fu": "Agree on what counts as health information, for example appointments, medication and symptoms.",
+    "br": [
+     {
+      "if_they": "agree",
+      "you_could": "Thank them and let the agreement stand. You don’t need to keep revisiting it."
+     },
+     {
+      "if_they": "seem unsure what counts",
+      "you_could": "Give examples, or use the fallback they offered: when in doubt, ask."
+     }
+    ],
+    "stop": "If you notice yourself trying to forgive faster than you feel, you can pause. Repair can take time."
+   },
+   {
+    "g": "boundary",
+    "ap": "direct_boundary",
+    "f": "Morgan’s boundary is clear and was accepted (T5, T7, T13).",
+    "s": "For the record: I decide who knows about my diagnosis. If anyone asks you, “ask Morgan” is the whole answer.",
+    "fu": "If it helps, agree on a short phrase Alex can use when someone asks.",
+    "br": [
+     {
+      "if_they": "agree",
+      "you_could": "Leave it there. The boundary stands without more explanation."
+     },
+     {
+      "if_they": "minimise it again",
+      "you_could": "Say it once more: “It isn’t about whether they’d tell anyone. It’s my decision.” You don’t need to win the argument for the boundary to count."
+     }
+    ],
+    "stop": "If the same boundary has to be defended again and again, that pattern matters more than any one conversation."
+   },
+   {
+    "g": "boundary",
+    "ap": "nvc",
+    "f": "Morgan said they might tell Priya and Dev themself (T15). This is optional and entirely Morgan’s choice.",
+    "s": "Alex mentioned my diagnosis at dinner. I wasn’t ready to share it yet, so I’d be grateful if you kept it between us for now. I’m doing okay.",
+    "fu": "You don’t owe anyone more detail than you want to give.",
+    "br": [
+     {
+      "if_they": "ask more questions",
+      "you_could": "Answer what you want to and say, “That’s all I want to share for now.”"
+     },
+     {
+      "if_they": "have already told someone",
+      "you_could": "Ask who, if you want to know, and decide then whether to say anything to that person."
+     }
+    ],
+    "stop": "You can end the conversation at any point. Not sending a message at all is also a valid choice."
+   },
+   {
+    "g": "clarify",
+    "ap": "clarifying_question",
+    "f": "Morgan already has a specific account (T9). If anything is still unclear, a short question can settle it.",
+    "s": "Did Priya or Dev ask anything else, or say anything after?",
+    "fu": "Once you know what you need to decide what to do, you can stop asking.",
+    "br": [
+     {
+      "if_they": "say no",
+      "you_could": "Take that as the answer for now."
+     },
+     {
+      "if_they": "remember something new",
+      "you_could": "Thank them for telling you, and decide whether it changes your plan."
+     }
+    ],
+    "stop": "If going over it again starts to feel like reliving it, it is fine to stop."
+   }
+  ],
+  "unknowns": [
+   "What Priya and Dev understood, and whether they have told anyone.",
+   "How this conversation would have gone face to face; text carries no tone.",
+   "Whether the commitment at T13 is kept. That can only be shown over time.",
+   "Whether this was a one-off. One conversation cannot show a pattern."
+  ],
+  "decoder": [
+   {
+    "turn": "T4",
+    "q": "It was just Priya and Dev though",
+    "s": "Alex",
+    "mv": "minimization",
+    "does": "“Just” makes the problem sound smaller by focusing on how few people were told, not on whether you agreed.",
+    "un": "Whether it was okay to share without asking.",
+    "fair": "A reflex to reassure you that the damage is limited. Alex takes it back in the next message.",
+    "c": "strong"
+   },
+   {
+    "turn": "T4",
+    "q": "they'd never say anything",
+    "s": "Alex",
+    "mv": "reframe",
+    "does": "Turns a question about consent into a question about risk: will it spread?",
+    "un": "Who gets to decide who knows.",
+    "fair": "Alex may genuinely trust the friends and be trying to ease your worry.",
+    "c": "moderate"
+   }
+  ]
+ },
+ "tags": {
+  "request": "Request",
+  "question": "Question",
+  "disclosure": "Disclosure",
+  "boundary": "Boundary",
+  "refusal": "Refusal / stop request",
+  "consent_check": "Consent check",
+  "safety_concern": "Safety concern",
+  "pressure": "Pressure",
+  "acknowledgment": "Acknowledgment",
+  "direct_answer": "Direct answer",
+  "non_answer": "Non-answer / deflection",
+  "repair": "Repair",
+  "denial": "Denial",
+  "minimization": "Minimization",
+  "responsibility_shift": "Responsibility shift",
+  "third_party": "Third-party involvement",
+  "topic_change": "Topic change",
+  "escalation": "Escalation",
+  "de_escalation": "De-escalation",
+  "uncertainty": "Uncertainty / hedging"
+ },
+ "core": [
+  {
+   "id": "origin",
+   "text": "What concern or request started the discussion?"
+  },
+  {
+   "id": "wants",
+   "text": "What does each participant explicitly want?"
+  },
+  {
+   "id": "claims",
+   "text": "Which claims and assumptions shape the disagreement?"
+  },
+  {
+   "id": "same_question",
+   "text": "Are people answering the same question?"
+  },
+  {
+   "id": "refusals",
+   "text": "How are refusals and safety concerns addressed?"
+  },
+  {
+   "id": "turning_points",
+   "text": "Where does the conversation change direction?"
+  },
+  {
+   "id": "resolution",
+   "text": "What is acknowledged, repaired, or unresolved?"
+  },
+  {
+   "id": "alternatives",
+   "text": "What alternative explanations remain plausible?"
+  },
+  {
+   "id": "responses",
+   "text": "What response options match the goal?"
+  }
+ ],
+ "kinds": {
+  "empirical": "Empirical research",
+  "theory": "Theoretical explanation",
+  "clinical": "Clinical formulation",
+  "practitioner": "Practitioner technique",
+  "popular": "Popular / community model",
+  "logic": "Logic & argumentation standard"
+ },
+ "kb": [
+  {
+   "id": "framing",
+   "t": "Framing effects",
+   "d": "Judgment & bias",
+   "k": "empirical",
+   "def": "The same facts described differently (for example as a loss or as a gain) can lead people to different choices.",
+   "lim": "Framing research shows group-level tendencies in experiments. It does not show that a speaker framed something deliberately."
+  },
+  {
+   "id": "reference_dependence",
+   "t": "Reference points and loss aversion",
+   "d": "Judgment & bias",
+   "k": "empirical",
+   "def": "People judge outcomes relative to a reference point, and losses tend to weigh more than equivalent gains (prospect theory).",
+   "lim": "Developed for decisions under risk. Applying it to a relationship conversation is an analogy that generates questions, not conclusions."
+  },
+  {
+   "id": "dual_process",
+   "t": "Fast and slow judgment",
+   "d": "Judgment & bias",
+   "k": "theory",
+   "def": "A broad distinction between quick, intuitive judgment and slower, effortful reasoning.",
+   "lim": "A simplifying model; researchers debate how cleanly the two modes separate. A transcript cannot show which mode a person used."
+  },
+  {
+   "id": "confirmation_bias",
+   "t": "Confirmation bias",
+   "d": "Judgment & bias",
+   "k": "empirical",
+   "def": "The tendency to seek, interpret, and remember information in ways that fit what one already believes.",
+   "lim": "Everyone shows it to some degree; noting it is not an accusation. Subtext’s “competing explanations” section exists to counter it."
+  },
+  {
+   "id": "attribution",
+   "t": "Attributing behaviour to character",
+   "d": "Judgment & bias",
+   "k": "empirical",
+   "def": "People often explain others’ behaviour by character (“you’re selfish”) while explaining their own by circumstances (“I was tired”).",
+   "lim": "The size of the effect varies across studies and cultures. It describes a tendency, not a fact about a specific speaker."
+  },
+  {
+   "id": "moral_intuition",
+   "t": "Moral intuition and post-hoc justification",
+   "d": "Judgment & bias",
+   "k": "theory",
+   "def": "Haidt’s social intuitionist model proposes that moral judgments often come first as intuitions, with reasons constructed afterwards.",
+   "lim": "A contested theory about moral judgment in general. It cannot establish that any particular reason was constructed after the fact."
+  },
+  {
+   "id": "cognitive_dissonance",
+   "t": "Cognitive dissonance",
+   "d": "Judgment & bias",
+   "k": "theory",
+   "def": "Discomfort that can arise when conduct conflicts with beliefs or self-image, which people may reduce by changing beliefs, adding justifications, or minimising the conduct.",
+   "lim": "A well-studied theory, but it describes possible internal states. The transcript shows words, not the presence of dissonance."
+  },
+  {
+   "id": "reciprocity",
+   "t": "Reciprocity",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "People tend to feel obliged to return favours, concessions, or gifts.",
+   "lim": "Reciprocity is a normal part of relationships. Its presence is only a concern when obligation is used to override a refusal."
+  },
+  {
+   "id": "commitment_consistency",
+   "t": "Commitment and consistency",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "Once people commit to something, they tend to act consistently with that commitment.",
+   "lim": "Keeping agreements is often reasonable. The question is whether the later request is actually within what was agreed."
+  },
+  {
+   "id": "social_proof",
+   "t": "Social proof",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "People look to what others do or think to decide what is appropriate.",
+   "lim": "Other people’s views can be relevant information. They do not settle whether a specific boundary should be respected."
+  },
+  {
+   "id": "authority",
+   "t": "Authority",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "People tend to defer to perceived experts or people in authority.",
+   "lim": "Expert input can be legitimate evidence. The issue is whether it is relevant and accurately reported."
+  },
+  {
+   "id": "liking",
+   "t": "Liking",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "People are more easily persuaded by those they like or feel close to.",
+   "lim": "Affection is not manipulation. Note only whether warmth is offered instead of, or as a condition for, respecting a no."
+  },
+  {
+   "id": "scarcity",
+   "t": "Scarcity and urgency",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "Things seem more valuable, and decisions more pressing, when opportunities appear limited.",
+   "lim": "Some decisions are genuinely time-limited. The question is whether the urgency is real and whether it is used to cut short a decision."
+  },
+  {
+   "id": "unity",
+   "t": "Unity (shared identity)",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "Appeals to a shared “we” — family, team, the relationship — can increase compliance.",
+   "lim": "Shared identity is central to close relationships. It becomes a concern only when it is used to override an individual decision."
+  },
+  {
+   "id": "contrast",
+   "t": "Perceptual contrast",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "Something seems smaller or larger depending on what it is compared with.",
+   "lim": "Comparison can be a fair way to calibrate. It does not answer whether the specific conduct was acceptable."
+  },
+  {
+   "id": "foot_in_the_door",
+   "t": "Foot-in-the-door",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "Agreeing to a small request can make people more likely to agree to a larger related request later.",
+   "lim": "Effect sizes in replications are modest. A sequence that resembles the technique does not show it was used intentionally."
+  },
+  {
+   "id": "door_in_the_face",
+   "t": "Door-in-the-face",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "After refusing a large request, people may be more likely to accept a smaller one presented as a concession.",
+   "lim": "Compromise is a normal part of negotiation. It is a concern only when the “smaller” request still crosses a stated boundary."
+  },
+  {
+   "id": "low_ball",
+   "t": "Low-ball and changed terms",
+   "d": "Influence & compliance",
+   "k": "empirical",
+   "def": "After someone commits, the terms are changed to be less favourable, and the earlier commitment keeps them going.",
+   "lim": "Plans change for ordinary reasons. The question is whether the person was asked again about the new terms."
+  },
+  {
+   "id": "moral_disengagement",
+   "t": "Moral disengagement (overview)",
+   "d": "Moral disengagement",
+   "k": "theory",
+   "def": "Bandura described eight ways people can make harmful conduct feel acceptable to themselves, grouped around the conduct, the person’s agency, the outcomes, and the person affected.",
+   "lim": "Measured mainly through questionnaires about general tendencies. Finding a phrase that fits a mechanism is an interpretation of language, not proof of a disengaged mental state."
+  },
+  {
+   "id": "md_moral_justification",
+   "t": "Moral justification",
+   "d": "Moral disengagement",
+   "k": "theory",
+   "def": "Conduct is presented as serving a worthy purpose (“I did it for the relationship”).",
+   "lim": "People often do have good purposes. Naming the mechanism does not say the purpose is false."
+  },
+  {
+   "id": "md_euphemistic_labeling",
+   "t": "Euphemistic labelling",
+   "d": "Moral disengagement",
+   "k": "theory",
+   "def": "Softer language makes conduct sound more benign (“a little nudge”, “just checking in”).",
+   "lim": "Mild wording can be ordinary politeness. Compare with what was actually described."
+  },
+  {
+   "id": "md_advantageous_comparison",
+   "t": "Advantageous comparison",
+   "d": "Moral disengagement",
+   "k": "theory",
+   "def": "Conduct is compared with something worse so it looks acceptable.",
+   "lim": "Comparison can be a fair attempt at proportion."
+  },
+  {
+   "id": "md_displacement_responsibility",
+   "t": "Displacement of responsibility",
+   "d": "Moral disengagement",
+   "k": "theory",
+   "def": "Responsibility is placed on someone else’s wishes or instructions (“they wanted it”, “I was asked to”).",
+   "lim": "Sometimes others really did direct the action. Check what the transcript documents."
+  },
+  {
+   "id": "md_diffusion_responsibility",
+   "t": "Diffusion of responsibility",
+   "d": "Moral disengagement",
+   "k": "theory",
+   "def": "Responsibility is spread across a group so no one person owns the decision (“we all agreed”).",
+   "lim": "Shared decisions are real. The issue is whether a group label hides an individual’s non-agreement."
+  },
+  {
+   "id": "md_minimizing_consequences",
+   "t": "Disregarding or minimising consequences",
+   "d": "Moral disengagement",
+   "k": "theory",
+   "def": "The impact of conduct is minimised, ignored, or disputed (“it wasn’t a big deal”).",
+   "lim": "People can honestly disagree about impact. Minimising is a pattern of response, not proof of indifference."
+  },
+  {
+   "id": "md_dehumanization",
+   "t": "Dehumanisation",
+   "d": "Moral disengagement",
+   "k": "theory",
+   "def": "The affected person is described in ways that strip away their individuality or feelings.",
+   "lim": "Developed to explain severe harm. Applying it to ordinary disagreement risks overstatement."
+  },
+  {
+   "id": "md_attribution_of_blame",
+   "t": "Attribution of blame",
+   "d": "Moral disengagement",
+   "k": "theory",
+   "def": "The affected person is blamed for provoking the conduct (“you made me”).",
+   "lim": "Both people may have contributed to a conflict. Check whether the reply addresses the concern at all."
+  },
+  {
+   "id": "triangulation",
+   "t": "Triangulation (Bowen)",
+   "d": "Relational systems",
+   "k": "clinical",
+   "def": "In Bowen family systems theory, tension between two people is often managed by drawing in a third person or topic.",
+   "lim": "A clinical theory. Mentioning a third person is not triangulation by itself, and in multi-partner relationships other partners are often legitimately involved."
+  },
+  {
+   "id": "drama_triangle",
+   "t": "Drama triangle (Karpman)",
+   "d": "Relational systems",
+   "k": "popular",
+   "def": "A model of shifting positions — persecutor, victim, rescuer — that people can take in conflict.",
+   "lim": "An interpretive model with little formal research. Positions are moves in a moment, not identities, and Subtext never assigns role scores or percentages."
+  },
+  {
+   "id": "coalitions",
+   "t": "Coalitions in triads",
+   "d": "Relational systems",
+   "k": "theory",
+   "def": "Sociologists from Simmel onward note that three-person groups tend to form pairings, which can leave one member outnumbered.",
+   "lim": "A tentative alliance in one conversation is not a coordinated plan. Agreement between two people can be genuine."
+  },
+  {
+   "id": "couple_privilege",
+   "t": "Couple privilege and hierarchy",
+   "d": "Non-monogamy & group agreements",
+   "k": "popular",
+   "def": "A community term from non-monogamy for advantages a pre-existing couple may hold over a newer partner — for example, making rules that affect the newer partner without them.",
+   "lim": "A community concept without a single canonical source or much formal research. Openly chosen hierarchy is different from imposed or undisclosed inequality."
+  },
+  {
+   "id": "cnm_research",
+   "t": "Research on consensual non-monogamy",
+   "d": "Non-monogamy & group agreements",
+   "k": "empirical",
+   "def": "Studies find that consensually non-monogamous relationships face considerable stigma, while reported relationship functioning is broadly similar to monogamous relationships.",
+   "lim": "Research samples are often convenience samples. Group findings say nothing about whether a particular relationship is healthy."
+  },
+  {
+   "id": "agreements_layers",
+   "t": "Individual, pair and group agreements",
+   "d": "Non-monogamy & group agreements",
+   "k": "practitioner",
+   "def": "In multi-person relationships, an individual’s boundary, an agreement between two people, and an agreement of the whole group are different things.",
+   "lim": "An organising tool used by this app, not a research finding."
+  },
+  {
+   "id": "darvo",
+   "t": "DARVO",
+   "d": "Betrayal & defensive responses",
+   "k": "empirical",
+   "def": "Deny, Attack, and Reverse Victim and Offender: a response pattern in which a person confronted about wrongdoing denies it, attacks the person confronting them, and presents themselves as the one harmed.",
+   "lim": "Denial alone is not DARVO. A valid objection is not a reversal. The concept describes a response pattern, not a person, and cannot show whether the original allegation is true."
+  },
+  {
+   "id": "betrayal_trauma",
+   "t": "Betrayal trauma theory",
+   "d": "Betrayal & defensive responses",
+   "k": "theory",
+   "def": "Harm by someone a person depends on or trusts can carry particular weight, and can make it harder to recognise or name what happened.",
+   "lim": "A theory about trauma and memory. Subtext does not assess trauma and nobody needs a trauma history for their boundary to count."
+  },
+  {
+   "id": "invalidating_responses",
+   "t": "Invalidating responses to disclosure",
+   "d": "Betrayal & defensive responses",
+   "k": "empirical",
+   "def": "Responses such as disbelief, blame, minimising, or changing the subject after someone discloses a harm; research links negative reactions with worse outcomes for the person disclosing.",
+   "lim": "Research comes mostly from disclosures of sexual violence and institutional settings. Questioning details is not always invalidation."
+  },
+  {
+   "id": "gaslighting",
+   "t": "Gaslighting",
+   "d": "Betrayal & defensive responses",
+   "k": "theory",
+   "def": "Attempts to make someone doubt their perception, memory, or sanity, often drawing on social inequalities to be credible.",
+   "lim": "Disagreement is not gaslighting. Different memories of the same event are common. One denial does not establish a pattern."
+  },
+  {
+   "id": "consent",
+   "t": "Consent is specific, current and revocable",
+   "d": "Consent & boundaries",
+   "k": "empirical",
+   "def": "Research reviews describe consent as an internal willingness that is communicated; agreement to one activity, at one time, does not imply agreement to another, and it can be withdrawn.",
+   "lim": "Much research concerns sexual consent among students. The principles apply widely, but the transcript shows communication, not internal willingness."
+  },
+  {
+   "id": "boundaries_not_arguments",
+   "t": "Feelings and boundaries are not arguments",
+   "d": "Consent & boundaries",
+   "k": "logic",
+   "def": "“I don’t want this” is a statement of a person’s position, not a claim that needs to win a debate to be valid.",
+   "lim": "Proposals about what others should do are claims and can be discussed. A boundary over one’s own body or participation is not."
+  },
+  {
+   "id": "fawning",
+   "t": "Fawning (appeasement)",
+   "d": "Stress & protective responses",
+   "k": "clinical",
+   "def": "A clinical formulation describing appeasing or people-pleasing as a possible protective response to threat.",
+   "lim": "A clinical and popular formulation, not an established diagnostic category. A conciliatory statement does not establish fawning, and it cannot be diagnosed from a transcript."
+  },
+  {
+   "id": "polyvagal",
+   "t": "Polyvagal theory (qualified)",
+   "d": "Stress & protective responses",
+   "k": "theory",
+   "def": "A theory linking autonomic nervous-system states to social engagement and defensive responses.",
+   "lim": "Its physiological premises are strongly contested. Subtext never infers nervous-system states, shutdown, or “collapse” from words on a page."
+  },
+  {
+   "id": "toulmin",
+   "t": "Toulmin model of argument",
+   "d": "Argument & logic",
+   "k": "logic",
+   "def": "Breaks an argument into a claim, the grounds offered for it, the warrant linking them, backing for the warrant, a qualifier, and possible rebuttals.",
+   "lim": "Reconstructing an argument is interpretive; the speaker may not have intended the reconstructed warrant."
+  },
+  {
+   "id": "validity_soundness",
+   "t": "Validity, soundness and inductive strength",
+   "d": "Argument & logic",
+   "k": "logic",
+   "def": "A valid argument’s conclusion follows if its premises are true; a sound argument is valid with true premises; an inductive argument makes its conclusion more or less probable.",
+   "lim": "Logic tests structure, not whether premises are true or whether a request is fair."
+  },
+  {
+   "id": "charity",
+   "t": "Charitable reconstruction",
+   "d": "Argument & logic",
+   "k": "logic",
+   "def": "Restate an argument in its strongest reasonable form before criticising it (Dennett popularised Rapoport’s rules for this).",
+   "lim": "Charity is about fairness in reading, not about excusing conduct."
+  },
+  {
+   "id": "consistency",
+   "t": "Consistency and contradiction",
+   "d": "Argument & logic",
+   "k": "logic",
+   "def": "Two claims are inconsistent if they cannot both be true. Logicians such as Priest examine how to reason carefully in the presence of contradictions.",
+   "lim": "Apparent contradictions often dissolve once terms are clarified; people also change their minds."
+  },
+  {
+   "id": "dialogue_types",
+   "t": "Dialogue types and commitments",
+   "d": "Argument & logic",
+   "k": "logic",
+   "def": "Walton and Krabbe distinguish types of dialogue (persuasion, negotiation, inquiry, quarrel…) with different rules; problems arise when one type shifts into another.",
+   "lim": "Real conversations mix types; classification is interpretive."
+  },
+  {
+   "id": "argument_schemes",
+   "t": "Argumentation schemes",
+   "d": "Argument & logic",
+   "k": "logic",
+   "def": "Common patterns of everyday reasoning (from expert opinion, from consequences, from analogy) each come with critical questions that test them.",
+   "lim": "A scheme being used is not a fallacy; only failing its critical questions is a weakness."
+  },
+  {
+   "id": "new_rhetoric",
+   "t": "Audience and the New Rhetoric",
+   "d": "Rhetoric",
+   "k": "theory",
+   "def": "Perelman and Olbrechts-Tyteca analyse argument as adapted to an audience, starting from premises the audience is presumed to accept.",
+   "lim": "A theory of persuasion, not a test of truth."
+  },
+  {
+   "id": "aristotle_appeals",
+   "t": "Ethos, pathos and logos",
+   "d": "Rhetoric",
+   "k": "theory",
+   "def": "Aristotle’s three modes of persuasion: the speaker’s character, the audience’s emotions, and the argument itself.",
+   "lim": "Emotional appeals are not fallacies by default; they can be relevant."
+  },
+  {
+   "id": "red_herring",
+   "t": "Red herring",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "An irrelevant topic is introduced, drawing attention away from the issue under discussion.",
+   "lim": "Topic changes can be relevant context or a needed break."
+  },
+  {
+   "id": "straw_man",
+   "t": "Straw man",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "A position is misrepresented in a weaker or more extreme form and then attacked.",
+   "lim": "Paraphrase is often imprecise without intent to distort."
+  },
+  {
+   "id": "false_equivalence",
+   "t": "False equivalence",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "Two things are treated as equivalent because they share a feature, ignoring relevant differences.",
+   "lim": "Many comparisons are partly apt; identify the specific difference that matters."
+  },
+  {
+   "id": "special_pleading",
+   "t": "Special pleading / double standard",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "A standard is applied to others but an exception is claimed for oneself without justification.",
+   "lim": "Sometimes a relevant difference does justify different treatment."
+  },
+  {
+   "id": "non_sequitur",
+   "t": "Non sequitur",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "A conclusion that does not follow from the reasons given.",
+   "lim": "An unstated premise may make the step reasonable; reconstruct it before judging."
+  },
+  {
+   "id": "unsupported_causal",
+   "t": "Unsupported causal claim",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "A cause is asserted without adequate support, often because one thing followed another.",
+   "lim": "The causal claim may be true; the problem is only the lack of support."
+  },
+  {
+   "id": "circular_reasoning",
+   "t": "Circular reasoning",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "The conclusion is assumed in the premises.",
+   "lim": "Brief restatements in conversation are not always offered as arguments."
+  },
+  {
+   "id": "shifting_standards",
+   "t": "Shifting standards",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "The criteria for accepting a concern change each time they are met (“moving the goalposts”).",
+   "lim": "New information can legitimately raise new questions."
+  },
+  {
+   "id": "equivocation",
+   "t": "Equivocation",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "A word is used in two different senses within one argument.",
+   "lim": "Clarifying the term often resolves the disagreement."
+  },
+  {
+   "id": "ad_hominem",
+   "t": "Ad hominem",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "Attacking the person making a point instead of the point.",
+   "lim": "A person’s reliability can be relevant when the claim depends on their testimony."
+  },
+  {
+   "id": "tu_quoque",
+   "t": "Tu quoque (“what about you”)",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "A criticism is deflected by pointing out the critic’s own conduct.",
+   "lim": "Raising a related grievance can be fair if the original concern is also answered."
+  },
+  {
+   "id": "false_dilemma",
+   "t": "False dilemma",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "Only two options are presented when more exist.",
+   "lim": "Some choices really are binary."
+  },
+  {
+   "id": "hasty_generalization",
+   "t": "Hasty generalisation",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "A general conclusion drawn from too few cases.",
+   "lim": "Several consistent examples can support a tentative pattern."
+  },
+  {
+   "id": "appeal_to_popularity",
+   "t": "Appeal to popularity (bandwagon)",
+   "d": "Fallacies & reasoning problems",
+   "k": "logic",
+   "def": "Treating something as true or right because many people believe or do it. (The supplied knowledge base uses this example: “Everyone is buying Bitcoin, so it must be a smart investment.”)",
+   "lim": "Common practice can be evidence about norms, not about an individual boundary."
+  },
+  {
+   "id": "nvc",
+   "t": "Nonviolent Communication (NVC)",
+   "d": "Communication",
+   "k": "practitioner",
+   "def": "Rosenberg’s method: describe an observation, name a feeling, link it to a need, and make a specific, doable request.",
+   "lim": "A practitioner method with limited controlled research. It can be misused to demand emotional labour from the person harmed."
+  },
+  {
+   "id": "conversational_style",
+   "t": "Conversational style and overlap",
+   "d": "Communication",
+   "k": "theory",
+   "def": "Tannen shows how people differ in pacing, overlap, and indirectness; overlap can be cooperative (enthusiastic) or competitive (taking the floor).",
+   "lim": "Tone, pacing, and overlap cannot be reliably inferred from punctuation or text alone."
+  },
+  {
+   "id": "metamessages",
+   "t": "Messages and metamessages",
+   "d": "Communication",
+   "k": "theory",
+   "def": "Beyond the literal message, talk carries a metamessage about the relationship — who has standing, who is being listened to.",
+   "lim": "Metamessages are interpretations; different listeners may hear different ones."
+  },
+  {
+   "id": "repair",
+   "t": "Repair attempts",
+   "d": "Communication",
+   "k": "practitioner",
+   "def": "Statements that try to reduce tension or restore connection during conflict; specific acknowledgment and concrete commitments tend to be more meaningful than general apologies.",
+   "lim": "Drawn from relationship research and practitioner work. A repair attempt is not owed acceptance, and its sincerity cannot be read from text."
+  },
+  {
+   "id": "four_horsemen",
+   "t": "Criticism, contempt, defensiveness, stonewalling",
+   "d": "Communication",
+   "k": "practitioner",
+   "def": "Four conflict behaviours Gottman’s research associated with poorer relationship outcomes.",
+   "lim": "The research concerns patterns across many interactions, not single conversations. Not a prediction about any relationship."
+  },
+  {
+   "id": "conversation_repair",
+   "t": "Repair in conversation analysis",
+   "d": "Communication",
+   "k": "empirical",
+   "def": "In conversation analysis, “repair” means fixing troubles of speaking, hearing, or understanding — for example “No, what I meant was…”.",
+   "lim": "A technical sense of “repair”, different from relationship repair."
+  },
+  {
+   "id": "principled_negotiation",
+   "t": "Principled negotiation",
+   "d": "Negotiation & strategy",
+   "k": "practitioner",
+   "def": "Fisher and Ury: separate people from the problem, focus on interests not positions, invent options for mutual gain, use objective criteria, and know your best alternative (BATNA).",
+   "lim": "Designed for negotiable issues. It assumes both sides can say no."
+  },
+  {
+   "id": "tactical_empathy",
+   "t": "Tactical empathy",
+   "d": "Negotiation & strategy",
+   "k": "practitioner",
+   "def": "Voss’s approach: label the other person’s emotions, mirror key words, and ask calibrated “how/what” questions.",
+   "lim": "A practitioner technique from hostage negotiation, with little controlled research on everyday relationships. Can feel manipulative if used insincerely."
+  },
+  {
+   "id": "negotiation_analysis",
+   "t": "Negotiation analysis",
+   "d": "Negotiation & strategy",
+   "k": "practitioner",
+   "def": "Malhotra and Bazerman combine research and practice on preparing, reading interests, and avoiding common judgment errors in negotiation.",
+   "lim": "Developed largely for business negotiation."
+  },
+  {
+   "id": "strategic_commitment",
+   "t": "Commitments and threats (Schelling)",
+   "d": "Negotiation & strategy",
+   "k": "theory",
+   "def": "Schelling analysed how commitments, threats, and focal points shape bargaining.",
+   "lim": "Game-theoretic; people in relationships are not purely strategic actors."
+  },
+  {
+   "id": "choice_architecture",
+   "t": "Choice architecture and defaults",
+   "d": "Behavioural economics",
+   "k": "theory",
+   "def": "How options are presented — especially defaults — shapes what people choose.",
+   "lim": "Developed for policy design; individual effects of nudges vary and some are small."
+  },
+  {
+   "id": "predictable_irrationality",
+   "t": "Predictable irrationality (popular behavioural economics)",
+   "d": "Behavioural economics",
+   "k": "popular",
+   "def": "Popular accounts of systematic departures from rational choice, such as the effect of social versus market norms.",
+   "lim": "A popular book; some studies by its author have faced serious data-integrity problems, including a 2021 retraction. Verify any specific claim."
+  },
+  {
+   "id": "brain_study_limits",
+   "t": "What brain studies can and cannot tell you",
+   "d": "What a transcript cannot show",
+   "k": "empirical",
+   "def": "Brain research describes averages across groups of people in controlled settings. It cannot read the mind of a person in a conversation.",
+   "lim": ""
+  },
+  {
+   "id": "social_pain",
+   "t": "Social pain: rejection, exclusion and being ignored",
+   "d": "Brain & body (group-level research)",
+   "k": "empirical",
+   "def": "Being rejected, excluded or ignored is distressing for most people, and research treats it as a real form of pain, not oversensitivity.",
+   "lim": ""
+  },
+  {
+   "id": "feeling_understood",
+   "t": "Feeling understood versus dismissed",
+   "d": "Brain & body (group-level research)",
+   "k": "empirical",
+   "def": "Validation means showing you understand what someone said and why it matters to them. It does not mean agreeing.",
+   "lim": ""
+  },
+  {
+   "id": "thinking_under_threat",
+   "t": "Thinking under threat",
+   "d": "Brain & body (group-level research)",
+   "k": "empirical",
+   "def": "When people feel threatened or judged, it becomes harder to think flexibly, hold several points in mind and listen.",
+   "lim": ""
+  },
+  {
+   "id": "conflict_and_health",
+   "t": "Hostile conflict and health",
+   "d": "Brain & body (group-level research)",
+   "k": "empirical",
+   "def": "Relationship quality and repeated hostile conflict are linked to physical health, though average effects are small.",
+   "lim": ""
+  },
+  {
+   "id": "freeze_immobility",
+   "t": "Freezing and tonic immobility",
+   "d": "Brain & body (group-level research)",
+   "k": "empirical",
+   "def": "Under severe threat, some people go still, go quiet or cannot move. This is a recognised defensive response, not a choice to agree.",
+   "lim": ""
+  },
+  {
+   "id": "inter_brain_synchrony",
+   "t": "Two-brain research during conversation",
+   "d": "Brain & body (group-level research)",
+   "k": "empirical",
+   "def": "'Hyperscanning' records two people's brains at once to see how their activity lines up during interaction.",
+   "lim": ""
+  },
+  {
+   "id": "oxytocin_trust",
+   "t": "Oxytocin and trust (popular claim)",
+   "d": "Brain & body (group-level research)",
+   "k": "empirical",
+   "def": "Oxytocin is often called the 'love' or 'trust' hormone.",
+   "lim": ""
+  },
+  {
+   "id": "emotion_regulation",
+   "t": "Emotion regulation strategies",
+   "d": "Emotion & repair",
+   "k": "empirical",
+   "def": "The ways people influence their own feelings: changing the situation, shifting attention, reframing, or holding back expression.",
+   "lim": ""
+  },
+  {
+   "id": "naming_feelings",
+   "t": "Naming feelings (affect labelling)",
+   "d": "Emotion & repair",
+   "k": "empirical",
+   "def": "Putting a feeling into words, such as 'I feel scared', 'I feel dismissed'.",
+   "lim": ""
+  },
+  {
+   "id": "co_regulation",
+   "t": "Calming each other (interpersonal emotion regulation)",
+   "d": "Emotion & repair",
+   "k": "theory",
+   "def": "People often regulate feelings with and through others: seeking comfort, or soothing someone else.",
+   "lim": ""
+  },
+  {
+   "id": "apology_repair",
+   "t": "Apology and repair",
+   "d": "Emotion & repair",
+   "k": "empirical",
+   "def": "Repair means acknowledging impact and responsibility and changing what happens next.",
+   "lim": ""
+  },
+  {
+   "id": "demand_withdraw",
+   "t": "Pursue and withdraw pattern",
+   "d": "Emotion & repair",
+   "k": "empirical",
+   "def": "One person presses for discussion or change while the other avoids or shuts down, and each move can intensify the other.",
+   "lim": ""
+  },
+  {
+   "id": "different_memories",
+   "t": "Different memories of the same event",
+   "d": "What a transcript cannot show",
+   "k": "empirical",
+   "def": "Honest people often remember the same event differently, and memory can change after the fact.",
+   "lim": ""
+  },
+  {
+   "id": "lie_detection_limits",
+   "t": "Why Subtext does not detect lies",
+   "d": "What a transcript cannot show",
+   "k": "empirical",
+   "def": "Neither people nor computers can reliably tell lies from truth by wording or style.",
+   "lim": ""
+  },
+  {
+   "id": "coercive_control",
+   "t": "Coercive control",
+   "d": "Coercive control",
+   "k": "empirical",
+   "def": "A pattern of behaviour over time that restricts someone's freedom through intimidation, isolation, monitoring, degradation or control of resources.",
+   "lim": ""
+  },
+  {
+   "id": "tech_coercive_control",
+   "t": "Technology-facilitated coercive control",
+   "d": "Coercive control",
+   "k": "empirical",
+   "def": "Using phones, apps, accounts or location sharing to monitor, threaten or control a partner.",
+   "lim": ""
+  },
+  {
+   "id": "sexual_compliance",
+   "t": "Going along with sex you don't want",
+   "d": "Consent & boundaries",
+   "k": "empirical",
+   "def": "Agreeing to sex one does not desire. It differs from coercion, but pressure can turn compliance into coercion.",
+   "lim": ""
+  },
+  {
+   "id": "persuasion_neuroscience",
+   "t": "Neuroscience of persuasion",
+   "d": "Brain & body (group-level research)",
+   "k": "empirical",
+   "def": "Studies of how the brain responds to persuasive messages.",
+   "lim": ""
+  },
+  {
+   "id": "motivated_reasoning",
+   "t": "Motivated reasoning and the bias blind spot",
+   "d": "Judgment & bias",
+   "k": "empirical",
+   "def": "Wanting a conclusion shapes how people weigh evidence, and people see bias more easily in others than in themselves.",
+   "lim": ""
+  },
+  {
+   "id": "willpower_myth",
+   "t": "Willpower 'running out' (ego depletion)",
+   "d": "Judgment & bias",
+   "k": "empirical",
+   "def": "The idea that self-control is a limited resource that gets used up.",
+   "lim": ""
+  },
+  {
+   "id": "popular_terms",
+   "t": "Trauma bond and Stockholm syndrome",
+   "d": "Popular terms, used with care",
+   "k": "popular",
+   "def": "Popular terms for attachment to someone who causes harm.",
+   "lim": ""
+  }
+ ]
+}

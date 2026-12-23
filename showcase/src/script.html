@@ -1,0 +1,524 @@
+<script>
+{
+const D = {{DATA}};
+const IMGS = {briefing:null, inspector:"{{SCREEN_INSPECTOR}}", kb:"{{SCREEN_KB}}", audit:"{{SCREEN_AUDIT}}", playbook:"{{SCREEN_PLAYBOOK}}"};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const safe = (name, fn) => { try { fn(); } catch (e) { console.error(name, e); } };
+let gone = false;
+const TH = D.throuple, CP = D.couple;
+const turnIdx = id => parseInt(String(id).slice(1), 10) - 1;
+const CONF = {strong:'Strong support', moderate:'Moderate support', tentative:'Tentative', not_established:'Not established'};
+const confPill = c => `<span class="conf ${esc(c)}">${esc(CONF[c] || c)}</span>`;
+const SPK = {Sam:'var(--sam)', Jules:'var(--jules)', Rowan:'var(--rowan)', Dee:'var(--dee)', Morgan:'var(--sam)', Alex:'var(--jules)'};
+const CONCERN = new Set(['pressure','denial','minimization','responsibility_shift','third_party','topic_change','escalation','non_answer','safety_concern']);
+const POSITIVE = new Set(['acknowledgment','repair','consent_check','de_escalation','direct_answer','agreement']);
+const pol = t => CONCERN.has(t) ? 'c' : POSITIVE.has(t) ? 'p' : 'n';
+const HL = {c:['rgba(217,100,74,.30)','#f4a08a'], p:['rgba(127,208,195,.22)','#7fd0c3'], n:['rgba(197,187,232,.22)','#c5bbe8']};
+const tagLabel = t => D.tags[t] || t;
+const toast = msg => { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('show'), 2200); };
+function markIn(text, quotes, cls) {
+  // Wrap each quoted passage found in the text. Quotes are matched exactly.
+  let out = esc(text);
+  for (const q of quotes) {
+    if (!q) continue;
+    const e = esc(q);
+    const i = out.indexOf(e);
+    if (i >= 0) out = out.slice(0, i) + `<mark${cls ? ` class="${cls}"` : ''}>` + e + '</mark>' + out.slice(i + e.length);
+  }
+  return out;
+}
+
+/* ---------- Header and quick exit ---------- */
+safe('header', () => {
+  const bar = $('topbar');
+  const onScroll = () => bar.classList.toggle('solid', scrollY > 40);
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  const EXIT_URL = 'https://www.google.com/search?q=weather';
+  function exitNow() {
+    gone = true;
+    $('cover').classList.add('on');
+    document.title = 'Weather';
+    for (const el of document.querySelectorAll('main,footer,header')) el.remove();
+    try { history.replaceState(null, '', location.pathname); } catch (e) {}
+    try {
+      if (window.top !== window) { window.top.location.replace(EXIT_URL); return; }
+    } catch (e) { return; }
+    location.replace(EXIT_URL);
+  }
+  $('exitBtn').addEventListener('click', exitNow);
+  let last = 0;
+  addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || e.repeat || e.isComposing) return;
+    const now = Date.now();
+    if (last && now - last < 1000) { last = 0; exitNow(); } else last = now;
+  });
+});
+
+/* ---------- Hero shader ---------- */
+safe('shader', () => {
+  const cv = $('fx');
+  const gl = cv.getContext('webgl', {antialias:false, alpha:false, powerPreference:'low-power'});
+  if (!gl) { cv.style.background = 'radial-gradient(80% 70% at 70% 40%,#1d2b52,#0d1528)'; return; }
+  const vs = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  const fs = `precision highp float;
+uniform vec2 R;uniform float T;uniform vec2 M;uniform vec4 B;uniform float P;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);vec2 u=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),u.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),u.x),u.y);}
+float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<4;i++){v+=a*n(p);p=p*2.02+7.3;a*=.5;}return v;}
+void main(){
+  vec2 px=gl_FragCoord.xy;vec2 uv=px/R.y;vec2 m=M/R.y;
+  vec2 bd=max(B.xy-px,px-B.zw);float inT=1.-smoothstep(0.,70.*P,length(max(bd,0.)));
+  float d=length(uv-m);float lens=exp(-d*d*14.)*(1.-.8*inT);
+  float t=T*.045;
+  float warp=fbm(vec2(uv.x*1.1+t,uv.y*.9-t*.6))*1.6;
+  float rows=21.;
+  float y=uv.y*rows+warp*2.2;
+  float row=floor(y);float fy=fract(y);
+  float aa=rows/R.y*1.6;
+  float stroke=1.-smoothstep(.04,.04+aa,abs(fy-.5));
+  float wx=uv.x*6.5+h(vec2(row,1.))*10.;
+  float word=step(.36,n(vec2(wx,row*3.1)))*step(.14,fract(wx*.55+h(vec2(row,2.))));
+  float present=step(.22,h(vec2(row,7.)));
+  float text=stroke*word*present;
+  float y2=y+.5+sin(uv.x*4.6+row*1.7+T*.32)*.13+lens*sin(uv.x*14.+T*1.3)*.06;
+  float thread=1.-smoothstep(.028,.028+aa,abs(fract(y2)-.5));
+  float k=uv.y*.7+fbm(uv*1.4+t)*.35;
+  vec3 col=mix(vec3(.047,.078,.153),vec3(.086,.125,.235),clamp(k,0.,1.));
+  float fx=smoothstep(.12,.95,px.x/R.x);
+  col+=vec3(.96,.95,.92)*text*(.035+.075*fx)*(1.-lens*.55)*(1.-.85*inT);
+  vec3 tc=mix(vec3(.77,.73,.91),vec3(.5,.82,.76),smoothstep(.15,.95,px.x/R.x));
+  col+=tc*thread*(.02+.05*fx+lens*.85)*(1.-.75*inT);
+  col+=tc*lens*.05;
+  vec2 q=px/R;col*=.72+.28*pow(16.*q.x*q.y*(1.-q.x)*(1.-q.y),.18);
+  gl_FragColor=vec4(col,1.);
+}`;
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; };
+  const pr = gl.createProgram();
+  gl.attachShader(pr, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(pr); gl.useProgram(pr);
+  const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,3,-1,-1,3]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  const uR = gl.getUniformLocation(pr, 'R'), uT = gl.getUniformLocation(pr, 'T'), uM = gl.getUniformLocation(pr, 'M'), uB = gl.getUniformLocation(pr, 'B'), uP = gl.getUniformLocation(pr, 'P');
+  const copy = cv.parentElement.querySelector('.hero-in > div');
+  let box = [0, 0, 0, 0];
+  let W = 0, H = 0, dpr = 1;
+  const size = () => { dpr = Math.min(devicePixelRatio || 1, 1.5); const r = cv.getBoundingClientRect(); W = Math.max(1, Math.round(r.width * dpr)); H = Math.max(1, Math.round(r.height * dpr)); cv.width = W; cv.height = H; gl.viewport(0, 0, W, H); const c = copy.getBoundingClientRect(); box = [(c.left - r.left) * dpr, (r.bottom - c.bottom) * dpr, (c.right - r.left) * dpr, (r.bottom - c.top) * dpr]; };
+  const ro = new ResizeObserver(() => { size(); if (!running) draw(performance.now()); }); ro.observe(cv);
+  size();
+  const hero = cv.parentElement;
+  let mx = W * .72, my = H * .5, tx = mx, ty = my, lastMove = -1e9;
+  hero.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); tx = (e.clientX - r.left) * dpr; ty = (r.bottom - e.clientY) * dpr; lastMove = performance.now(); });
+  let running = false, raf = 0;
+  function draw(now) {
+    if (gone) { running = false; return; }
+    if (now - lastMove > 2500) { const s = now / 1000; tx = W * (.68 + .18 * Math.sin(s * .21)); ty = H * (.5 + .28 * Math.sin(s * .33 + 1)); }
+    mx += (tx - mx) * .06; my += (ty - my) * .06;
+    gl.uniform2f(uR, W, H); gl.uniform1f(uT, reduce ? 12 : now / 1000); gl.uniform2f(uM, mx, my); gl.uniform4f(uB, box[0], box[1], box[2], box[3]); gl.uniform1f(uP, dpr);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  }
+  const loop = now => { draw(now); if (running) raf = requestAnimationFrame(loop); };
+  if (reduce) { draw(0); return; }
+  const io = new IntersectionObserver(es => { const vis = es[0].isIntersecting && !document.hidden; if (vis && !running) { running = true; raf = requestAnimationFrame(loop); } else if (!vis) { running = false; cancelAnimationFrame(raf); } });
+  io.observe(hero);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) { running = false; cancelAnimationFrame(raf); } else if (hero.getBoundingClientRect().bottom > 0) { running = true; raf = requestAnimationFrame(loop); } });
+});
+
+/* ---------- Lens card ---------- */
+safe('lens', () => {
+  const turns = Object.fromEntries(TH.turns.map(t => [t[0], t]));
+  const dec = Object.fromEntries(TH.decoder.map(d => [d.turn, d]));
+  const ann8 = TH.ann.find(a => a.turn === 'T8');
+  const MV = {reframe:'Reframe', minimization:'Minimising', third_party_appeal:'Third-party appeal', intent_for_conduct:'Intentions offered instead of conduct'};
+  const items = [
+    {id:'T4', q:dec.T4.q, tag:MV[dec.T4.mv], k:'c', a:['What it does', dec.T4.does], b:['Leaves unanswered', dec.T4.un]},
+    {id:'T8', q:ann8.q, tag:tagLabel(ann8.tag), k:'p', me:true, a:['What it does', ann8.obs], b:['Reading', ann8.int]},
+    {id:'T9', q:dec.T9.q, tag:MV[dec.T9.mv], k:'c', a:['What it does', dec.T9.does], b:['Leaves unanswered', dec.T9.un]},
+  ];
+  const html = items.map(it => { const t = turns[it.id]; return `<div class="msg${it.me ? ' me' : ''}" style="--c:${SPK[t[1]]}">
+    <span class="who"><i></i>${esc(t[1])} · ${esc(t[2])}</span>
+    <span class="bub">${markIn(t[3], [it.q])}</span>
+    <span class="sub"><span class="tag k-${it.k}">${esc(it.tag)}</span><span><b>${esc(it.a[0])}:</b> ${esc(it.a[1])}</span><span><b>${esc(it.b[0])}:</b> ${esc(it.b[1])}</span></span>
+  </div>`; }).join('');
+  $('lensUnder').innerHTML = html; $('lensOver').innerHTML = html;
+  const stage = $('lensStage'), lens = $('lens');
+  let x = 0, y = 0, r = 0, tx = 0, ty = 0, tr = 0, all = false, lastMove = -1e9, stop = 0, raf = 0;
+  const baseR = () => (innerWidth < 600 ? 74 : 92);
+  const subs = () => [...stage.querySelectorAll('.under .sub')];
+  function tourTarget(now) {
+    const s = subs(); if (!s.length) return;
+    const i = Math.floor(now / 2600) % s.length;
+    const sr = stage.getBoundingClientRect(), b = s[i].getBoundingClientRect();
+    tx = b.left - sr.left + Math.min(b.width * .45, 150); ty = b.top - sr.top + b.height / 2;
+  }
+  const big = () => { const b = stage.getBoundingClientRect(); return Math.hypot(b.width, b.height) + 20; };
+  function frame(now) {
+    if (gone) return;
+    if (!all && now - lastMove > 1800) tourTarget(now);
+    tr = all ? big() : baseR();
+    const k = reduce ? 1 : .14;
+    x += (tx - x) * k; y += (ty - y) * k; r += (tr - r) * (reduce ? 1 : .1);
+    stage.style.setProperty('--lx', x.toFixed(1) + 'px'); stage.style.setProperty('--ly', y.toFixed(1) + 'px'); stage.style.setProperty('--lr', r.toFixed(1) + 'px');
+    stage.style.setProperty('--ro', all ? 0 : 1);
+    if (running) raf = requestAnimationFrame(frame);
+  }
+  let running = false;
+  const start = () => { if (!running) { running = true; raf = requestAnimationFrame(frame); } };
+  const halt = () => { running = false; cancelAnimationFrame(raf); };
+  stage.addEventListener('pointermove', e => { const b = stage.getBoundingClientRect(); tx = e.clientX - b.left; ty = e.clientY - b.top; lastMove = performance.now(); });
+  stage.addEventListener('pointerdown', e => { const b = stage.getBoundingClientRect(); tx = e.clientX - b.left; ty = e.clientY - b.top; lastMove = performance.now(); });
+  $('lensAll').addEventListener('click', e => { all = !all; e.currentTarget.setAttribute('aria-pressed', all); e.currentTarget.textContent = all ? 'Back to the lens' : 'Show all of it'; if (reduce) frame(performance.now()); });
+  const b0 = stage.getBoundingClientRect(); x = tx = b0.width * .6; y = ty = 60;
+  if (reduce) { all = false; tourTarget(0); x = tx; y = ty; frame(0); stage.addEventListener('pointermove', () => frame(performance.now())); return; }
+  new IntersectionObserver(es => es[0].isIntersecting ? start() : halt()).observe(lens);
+});
+
+/* ---------- Nine questions ---------- */
+safe('questions', () => {
+  const ans = Object.fromEntries(TH.core.map(c => [c[0], c]));
+  const list = $('qlist'), panel = $('qans');
+  list.innerHTML = D.core.map(q => `<li role="none"><button role="tab" id="q-${q.id}" aria-selected="false" aria-controls="qans" data-q="${q.id}" tabindex="-1">
+    <svg width="18" height="18" aria-hidden="true"><use href="#arrow"/></svg><span>${esc(q.text)}</span></button></li>`).join('');
+  const btns = [...list.querySelectorAll('button')];
+  function pick(id, focus) {
+    for (const b of btns) { const on = b.dataset.q === id; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus(); }
+    const q = D.core.find(x => x.id === id), a = ans[id];
+    panel.setAttribute('aria-labelledby', 'q-' + id);
+    panel.innerHTML = `<p class="q">${esc(q.text)}</p><p class="a">${esc(a[1])}</p>
+      <div class="meta">${confPill(a[2])}<span class="small">Saturday night, fictional example</span></div>`;
+  }
+  list.addEventListener('click', e => { const b = e.target.closest('button'); if (b) pick(b.dataset.q); });
+  list.addEventListener('keydown', e => {
+    const i = btns.findIndex(b => b.getAttribute('aria-selected') === 'true');
+    const j = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? (i + 1) % btns.length : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? (i - 1 + btns.length) % btns.length : e.key === 'Home' ? 0 : e.key === 'End' ? btns.length - 1 : -1;
+    if (j >= 0) { e.preventDefault(); pick(btns[j].dataset.q, true); }
+  });
+  pick('same_question');
+});
+
+/* ---------- Scrolly demo ---------- */
+safe('demo', () => {
+  const T = TH.turns;
+  const annBy = {};
+  for (const a of TH.ann) (annBy[a.turn] ||= []).push(a);
+  const findBy = {};
+  for (const f of TH.findings) for (const [tid] of f.ev) findBy[tid] ||= f;
+  const tl = Object.fromEntries(TH.timeline.map(x => [x[0], x]));
+  const TLK = {denial:'c', topic_change:'c', escalation:'c', de_escalation:'p', acknowledgment:'p', repair:'p', agreement:'p'};
+  const MK = {c:'#f4a08a', p:'#7fd0c3', n:'#c5bbe8'};
+
+  // Transcript
+  $('turns').innerHTML = T.map(([id, s, ts, x], i) => {
+    const as = annBy[id] || [];
+    const quotes = as.map(a => a.q);
+    const k = as.length ? pol(as[0].tag) : 'n';
+    return `<article class="turn" id="t-${id}" data-i="${i}" style="--c:${SPK[s] || 'var(--dee)'};--hl:${HL[k][0]};--hlb:${HL[k][1]}">
+      <div class="who"><i></i>${esc(s)} <time>${esc(ts)}</time></div>
+      <p class="said">${markIn(x, quotes)}</p>
+      ${as.length ? `<div class="anns">${as.map(a => { const kk = pol(a.tag); return `<div class="ann" style="--hlb:${HL[kk][1]}">
+        <div class="row"><span class="tag k-${kk}">${esc(tagLabel(a.tag))}</span>${confPill(a.c)}</div>
+        <div>${esc(a.obs)}${a.int ? ' ' + esc(a.int) : ''}</div>
+        ${a.mech || a.alt || a.lim ? `<dl>${a.mech ? `<dt>Possible mechanism</dt><dd>${esc(a.mech)}</dd>` : ''}${a.alt ? `<dt>Could also be</dt><dd>${esc(a.alt)}</dd>` : ''}${a.lim ? `<dt>Can’t show</dt><dd>${esc(a.lim)}</dd>` : ''}</dl>` : ''}
+      </div>`; }).join('')}</div>` : ''}
+    </article>`;
+  }).join('');
+
+  // Arc
+  const words = T.map(t => t[3].split(/\s+/).filter(Boolean).length), maxW = Math.max(...words);
+  const arcHTML = T.map(([id, s, ts], i) => { const m = tl[id]; const k = m ? (TLK[m[1]] || 'n') : null;
+    return `<button type="button" data-i="${i}" style="--c:${SPK[s]};--h:${(14 + 86 * words[i] / maxW).toFixed(1)}%${k ? `;--m:${MK[k]}` : ''}" aria-label="Turn ${i + 1}, ${esc(s)}, ${esc(ts)}, ${words[i]} words${m ? '. ' + esc(m[2]) : ''}" title="${esc(s)} ${esc(ts)}${m ? ': ' + esc(m[2]) : ''}">${m ? '<i></i>' : ''}</button>`; }).join('');
+  $('arc').innerHTML = arcHTML; $('arcM').innerHTML = arcHTML;
+  for (const a of [$('arc'), $('arcM')]) a.addEventListener('click', e => { const b = e.target.closest('button'); if (b) document.getElementById('t-' + T[+b.dataset.i][0]).scrollIntoView({block:'center', behavior: reduce ? 'auto' : 'smooth'}); });
+  for (const b of $('arcM').querySelectorAll('button')) b.tabIndex = -1;
+
+  // Map
+  const N = {Rowan:[250, 64], Sam:[80, 250], Jules:[420, 250], Dee:[478, 96]};
+  const EK = {request:['#c5bbe8', 0], pressure:['#f4a08a', 0], criticism:['#f4a08a', 1], defense:['#e9b453', 0], invokes:['#9aa3b5', 1], acknowledgment:['#7fd0c3', 0]};
+  const LAB = ['asks for the no to count', 'asked again (reported)', 'criticism of Sam', 'speaks for Rowan', 'cites Dee', 'backs Sam’s no', 'don’t speak for me', 'thanks', 'hears the feeling, not the conduct'];
+  const OFF = [36, 18, 52, 30, 0, 30, -64, -64, -78];
+  const edges = TH.edges.map((e, i) => {
+    const first = Math.min(...e.ev.map(v => turnIdx(v[0])));
+    const partial = /Partial/.test(e.n);
+    return {...e, i, first, lab: LAB[i] || e.k, off: OFF[i] ?? 20, col: EK[e.k]?.[0] || '#c5bbe8', dash: EK[e.k]?.[1] || partial};
+  });
+  const svg = $('map');
+  const colors = [...new Set(edges.map(e => e.col))];
+  let s = `<defs>${colors.map((c, i) => `<marker id="ah${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="${c}"/></marker>`).join('')}</defs>`;
+  for (const e of edges) {
+    const [x1, y1] = N[e.f], [x2, y2] = N[e.t];
+    const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy), nx = -dy / L, ny = dx / L;
+    const r1 = e.f === 'Dee' ? 24 : 32, r2 = e.t === 'Dee' ? 26 : 36;
+    const mx = (x1 + x2) / 2 + nx * e.off * 2, my = (y1 + y2) / 2 + ny * e.off * 2;
+    const a1 = Math.atan2(my - y1, mx - x1), a2 = Math.atan2(my - y2, mx - x2);
+    const sx = x1 + Math.cos(a1) * r1, sy = y1 + Math.sin(a1) * r1, ex = x2 + Math.cos(a2) * r2, ey = y2 + Math.sin(a2) * r2;
+    const sg = e.off < 0 ? -1 : 1, lx = .25 * sx + .5 * mx + .25 * ex + nx * 12 * sg, ly = .25 * sy + .5 * my + .25 * ey + ny * 12 * sg;
+    e.lx = lx; e.ly = ly;
+    s += `<g class="edge off" data-e="${e.i}"><title>${esc(e.f)} to ${esc(e.t)}: ${esc(e.n)}</title>
+      <path d="M${sx.toFixed(1)} ${sy.toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}" stroke="${e.col}" marker-end="url(#ah${colors.indexOf(e.col)})" ${e.dash ? 'stroke-dasharray="5 5"' : 'pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"'}/>
+      <text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="middle" fill="${e.col}" stroke="#142039" stroke-width="5" paint-order="stroke">${esc(e.lab)}</text></g>`;
+  }
+  for (const [name, [x, y]] of Object.entries(N)) {
+    const absent = name === 'Dee';
+    s += `<g class="node" data-n="${name}"><circle cx="${x}" cy="${y}" r="${absent ? 24 : 32}" fill="#0d1528" stroke="${absent ? '#9aa3b5' : SPK[name].replace('var(', '').replace(')', '') }" ${absent ? 'stroke-dasharray="4 4"' : ''}/>
+      <text x="${x}" y="${y + 5}" text-anchor="middle">${name}</text>${absent ? `<text class="absent" x="${x}" y="${y - 34}" text-anchor="middle">not present</text>` : ''}</g>`;
+  }
+  svg.innerHTML += s;
+  const cs = getComputedStyle(document.documentElement);
+  for (const c of svg.querySelectorAll('.node circle')) { const v = c.getAttribute('stroke'); if (v.startsWith('--')) c.setAttribute('stroke', cs.getPropertyValue(v).trim()); }
+  const gEdges = [...svg.querySelectorAll('.edge')];
+  const gNodes = Object.fromEntries([...svg.querySelectorAll('.node')].map(g => [g.dataset.n, g.querySelector('circle')]));
+
+  // Findings
+  $('findings').innerHTML = TH.findings.map(f => `<article class="find">
+    <div class="meta">${confPill(f.c)}<span class="small">${f.b === 'documented' ? 'Based on documented words' : esc(f.b)}</span></div>
+    <h3>${esc(f.t)}</h3><p>${esc(f.s)}</p>
+    ${f.ev.filter(v => v[1]).slice(0, 2).map(v => { const t = T[turnIdx(v[0])]; return `<q>${esc(v[1])}</q><span class="small">${esc(t[1])} · ${esc(t[2])}</span>`; }).join('')}
+  </article>`).join('');
+
+  // Active turn
+  const els = [...document.querySelectorAll('.turn')];
+  const bars = [...$('arc').children], barsM = [...$('arcM').children];
+  let cur = -1;
+  function setCur(i) {
+    if (i === cur) return; cur = i;
+    els.forEach((el, j) => el.classList.toggle('on', j === i));
+    for (const set of [bars, barsM]) set.forEach((b, j) => { b.classList.toggle('past', j < i); b.classList.toggle('now', j === i); });
+    let fresh = -1; for (const e of edges) if (e.first <= i) fresh = Math.max(fresh, e.first);
+    gEdges.forEach((g, j) => { const on = edges[j].first <= i; g.classList.toggle('off', !on); g.classList.toggle('fresh', on && edges[j].first === fresh); const p = g.querySelector('path'); if (!edges[j].dash) p.setAttribute('stroke-dashoffset', on ? 0 : 1); });
+    const [id, sp, ts, x] = T[i];
+    for (const [n, c] of Object.entries(gNodes)) c.setAttribute('fill', n === sp ? '#22305a' : '#0d1528');
+    const as = annBy[id] || [];
+    const f = findBy[id];
+    const a = as[0];
+    $('nowcard').innerHTML = `<h4>Turn ${i + 1} of ${T.length} · ${esc(sp)} · ${esc(ts)}</h4>
+      <p class="t">“${esc(a ? a.q : x)}”</p>
+      <div class="meta">${as.length ? as.map(a => `<span class="tag k-${pol(a.tag)}">${esc(tagLabel(a.tag))}</span>`).join('') + confPill(a.c) : '<span class="small">Nothing noted on this turn. Not every line needs a comment.</span>'}</div>
+      ${f ? `<p class="small" style="margin-top:10px">Supports a finding: <b style="color:var(--snow)">${esc(f.t)}</b></p>` : ''}`;
+  }
+  setCur(0);
+  let ticking = false;
+  function check() {
+    ticking = false;
+    if (gone) return;
+    const mid = innerHeight * .45;
+    let best = 0, bd = Infinity;
+    for (let j = 0; j < els.length; j++) { const r = els[j].getBoundingClientRect(); const d = r.top <= mid && r.bottom >= mid ? 0 : Math.min(Math.abs(r.top - mid), Math.abs(r.bottom - mid)); if (d < bd) { bd = d; best = j; } }
+    setCur(best);
+  }
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, {passive:true});
+  check();
+});
+
+/* ---------- Five layers tilt ---------- */
+safe('layers', () => {
+  if (reduce) return;
+  const box = $('strata'), st = [...box.children];
+  let tick = false;
+  function upd() {
+    tick = false;
+    if (gone) return;
+    const r = box.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight * .9)));
+    st.forEach((el, i) => { const q = Math.min(1, Math.max(0, p * 1.35 - i * .08)); el.style.setProperty('--tilt', ((1 - q) * 38).toFixed(2)); el.style.setProperty('--z', ((1 - q) * -60).toFixed(1)); });
+  }
+  addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(upd); } }, {passive:true});
+  upd();
+});
+
+/* ---------- Triad checks, orbit, agreements ---------- */
+safe('triad', () => {
+  const L = {two_against_one:'Two-against-one pressure', couple_privilege:'Couple privilege or unequal decision-making', group_over_individual:'Group expectations overriding an individual boundary', intimacy_for_other:'Pressure to provide intimacy to please another partner', defending_absent:'Defending an absent person instead of addressing a disclosure', private_info_recruiting:'Private information used to recruit agreement', conflicting_agreements:'Conflicting or unclear agreements', unequal_exit:'Unequal freedom to refuse, pause, leave or renegotiate'};
+  const S = {supported:'Supported by passages', possible:'Possible, evidence limited', not_supported:'Not supported'};
+  $('checks').innerHTML = TH.triad.map(c => `<li><b>${esc(L[c.k] || c.k)}</b><span class="st ${esc(c.st)}">${esc(S[c.st] || c.st)}</span><p>${esc(c.x)}</p></li>`).join('');
+  const SC = {individual_boundary:'Individual boundary', pair_agreement:'Pair agreement', group_agreement:'Group agreement'};
+  const STS = {reported:'reported', stated:'stated', disputed:'disputed', proposed:'proposed'};
+  const pick = [TH.agreements.find(a => a.scope === 'individual_boundary'), TH.agreements.find(a => a.scope === 'pair_agreement'), TH.agreements.find(a => a.scope === 'group_agreement')].filter(Boolean);
+  $('agree').innerHTML = pick.map(a => `<div class="a"><h3>${esc(SC[a.scope])} · ${esc(STS[a.st] || a.st)}</h3><p>${esc(a.t)}</p><div class="ppl">${a.p.map(n => `<span style="color:${n === 'Sam' ? 'var(--sam-d)' : n === 'Jules' ? 'var(--jules-d)' : 'var(--rowan-d)'}">${esc(n)}</span>`).join('')}</div></div>`).join('');
+  const P = [['Sam', '#2f6fd0', -90], ['Jules', '#c07a00', 30], ['Rowan', '#a8479e', 150]].map(([n, c, a]) => [n, c, Math.cos(a * Math.PI / 180) * 118, Math.sin(a * Math.PI / 180) * 118]);
+  let o = `<style>#orbit .spin{animation:spin 90s linear infinite;transform-origin:0 0}#orbit .un{animation:spin 90s linear infinite reverse;transform-box:fill-box;transform-origin:center}#orbit .pulse{animation:pl 4.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pl{50%{transform:scale(1.12);opacity:.55}}</style>
+    <circle r="214" fill="none" stroke="#cfc8e6" stroke-width="1.5" stroke-dasharray="3 7"/>
+    <text y="-196" text-anchor="middle" font-family="Atkinson Next,sans-serif" font-size="15" font-weight="700" fill="#5b4c9e">shared agreements</text><g class="spin">`;
+  for (let i = 0; i < 3; i++) for (let j = i + 1; j < 3; j++) o += `<line x1="${P[i][2]}" y1="${P[i][3]}" x2="${P[j][2]}" y2="${P[j][3]}" stroke="#c5bbe8" stroke-width="2"/>`;
+  P.forEach(([n, c, x, y], i) => { o += `<circle class="pulse" style="animation-delay:${i * 1.5}s" cx="${x}" cy="${y}" r="70" fill="${c}" fill-opacity=".08" stroke="${c}" stroke-opacity=".5" stroke-width="1.5"/>
+    <circle cx="${x}" cy="${y}" r="34" fill="#faf7f2" stroke="${c}" stroke-width="3"/>
+    <g class="un"><text x="${x}" y="${y + 5}" text-anchor="middle" font-family="Atkinson Next,sans-serif" font-size="16" font-weight="800" fill="${c}">${n}</text></g>`; });
+  o += `</g>`;
+  $('orbit').innerHTML = o;
+});
+
+/* ---------- Repair thread ---------- */
+safe('repair', () => {
+  const flagsAt = {}, quotesAt = {};
+  for (const f of CP.flags) { const first = f.ev[0][0]; (flagsAt[first] ||= []).push(f); for (const [t, q] of f.ev) (quotesAt[t] ||= []).push([q, f.p]); }
+  const icon = p => p === 'positive'
+    ? '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#7fd0c3" stroke-width="2"/><path d="M6 10.5l2.6 2.6L14 7.5" fill="none" stroke="#7fd0c3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    : '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5l8 14.5H2z" fill="none" stroke="#f4a08a" stroke-width="2" stroke-linejoin="round"/><path d="M10 8v4M10 14.5v.3" stroke="#f4a08a" stroke-width="2.2" stroke-linecap="round"/></svg>';
+  $('thread').innerHTML = CP.turns.map(([id, s, ts, x]) => {
+    const fl = flagsAt[id] || [];
+    let body = esc(x);
+    for (const [q, p] of quotesAt[id] || []) { const e = esc(q); const i = body.indexOf(e); if (q && i >= 0) body = body.slice(0, i) + `<mark style="--fl:${p === 'positive' ? '#7fd0c3' : '#f4a08a'}">` + e + '</mark>' + body.slice(i + e.length); }
+    return `<div class="rt ${s === 'Morgan' ? 'm' : 'a'}"><div class="b"><small>${esc(s)} · ${esc(ts.split(', ').pop())}</small>${body}</div>
+      <div>${fl.map(f => `<div class="flag ${f.p === 'positive' ? 'pos' : 'con'}">${icon(f.p)}<div><b>${esc(f.t)}</b><span>${esc(f.x)}</span></div></div>`).join('')}</div></div>`;
+  }).join('');
+});
+
+/* ---------- Keyword scan ---------- */
+safe('scan', () => {
+  const RULES = [
+    ['refusal', /\b(i said no|no,? i don'?t want|i don'?t want (?:to|that|this)|please stop|stop it|i'?m not (?:okay|ok|comfortable) with|i'?m not doing (?:that|this)|i won'?t|leave me alone|not tonight|i'?m done)\b/gi],
+    ['boundary', /\b(i need (?:some )?space|i need you to (?:stop|not)|that'?s (?:my|a) (?:boundary|limit)|i'?m not willing|i don'?t consent|don'?t (?:touch|text|call) me|i'?m not ready)\b/gi],
+    ['request', /\b(can you|could you|would you|will you|i need you to|i want you to|i'?d like (?:you )?to|i'?m asking (?:you|for)|please\b)/gi],
+    ['disclosure', /\b(i felt|i feel|it made me feel|i was (?:scared|afraid|hurt|upset|uncomfortable)|i didn'?t feel|i haven'?t told|i need to tell you|i have to tell you)\b/gi],
+    ['acknowledgment', /\b(you'?re right|i hear you|i understand(?! why you)|that makes sense|i see (?:that|why|what)|fair (?:point|enough)|i get (?:it|that|why)|that'?s valid|i believe you)\b/gi],
+    ['repair', /\b(i'?m (?:so |really )?sorry (?:i|that|for)|i apologi[sz]e|my fault|i was wrong|i shouldn'?t have|it won'?t happen again|i'?ll (?:make sure|stop|do better|change)|how can i make (?:it|this) right)\b/gi],
+    ['denial', /\b(that never happened|i never (?:said|did|meant)|that'?s not what happened|that'?s not true|you'?re making (?:that|this|it) up|i didn'?t do (?:that|anything)|that'?s a lie)\b/gi],
+    ['minimization', /\b((?:it'?s|it was) not (?:a|that) big (?:deal)?|not a big deal|you'?re overreacting|it was just|calm down|you'?re (?:too|so) sensitive|it'?s nothing|blowing (?:this|it) out of proportion|it was one time|get over it)\b/gi],
+    ['responsibility_shift', /\b(you made me|because of you|if you hadn'?t|if you didn'?t|your fault|what about (?:you|when you)|you started (?:it|this)|you always|you never)\b/gi],
+    ['pressure', /\b(you have to|you owe|after everything|if you (?:really )?loved me|just this once|come on\b|don'?t be like that|it would mean (?:so much|a lot)|do it for (?:me|us|them)|you promised)\b/gi],
+    ['consent_check', /\b(is (?:that|this) (?:okay|ok|alright)|are you (?:okay|ok|comfortable|sure)|do you (?:still )?want to|we can stop|you can say no|is it okay if)\b/gi],
+    ['safety_concern', /\b(scared|afraid|unsafe|not safe|frightened|threaten(?:ed|ing)?|hurt me|grabbed|cornered)\b/gi],
+    ['uncertainty', /\b(maybe|i think|i guess|i'?m not sure|i don'?t know|i don'?t remember|probably|kind of|sort of|i can'?t remember)\b/gi],
+    ['topic_change', /\b(anyway|speaking of|that'?s not the point|let'?s talk about|the real (?:issue|problem) is|can we (?:just )?move on)\b/gi],
+    ['de_escalation', /\b(let'?s (?:take a break|slow down|pause)|i don'?t want to fight|can we start over|i'?m listening)\b/gi],
+  ];
+  const COMMON = new Set('The And But This That Then When What Why How Who Where Yes Yeah Okay Well Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April May June July August September October November December God Christmas English Just Like Look Listen Sorry Please Fine Sure Because Maybe Also Actually Honestly Really Come After Can Could Would Will You Your Its Not Did Do Don Never Always Thank Thanks Let Is Are Was We They She He It My Our'.split(' '));
+  const SAMPLES = [
+    "Ash: I said no. I'm not comfortable with it tonight.\nKit: Come on, just this once. It would mean so much to Rae. Rae had such a hard week.\nAsh: I don't want to.\nKit: After everything I've done for you? You're overreacting.\nAsh: Please stop asking.",
+    "Lee: I felt hurt when you read my messages.\nSky: That never happened. You're too sensitive.\nLee: Can you just say whether you read them?\nSky: What about when you went through my bag? You always do this.\nLee: I'm not sure that's the same thing.",
+    "Bo: I need to tell you something. I felt embarrassed when you joked about my job in front of everyone.\nCam: You're right. I shouldn't have said it, and I'm sorry that I did.\nCam: Is it okay if I ask how you'd like me to handle it next time?\nBo: Just don't make my work the joke.\nCam: I hear you. I'll stop, and if I slip, call me on it.",
+  ];
+  const ta = $('scanIn'), out = $('scanTxt'), cues = $('scanCues');
+  function scan() {
+    const text = ta.value;
+    const hits = [];
+    for (const [tag, re] of RULES) { re.lastIndex = 0; let m; while ((m = re.exec(text))) { hits.push({i:m.index, j:m.index + m[0].length, tag}); if (!m[0].length) re.lastIndex++; } }
+    const speakers = new Set([...text.matchAll(/^\s*([A-Z][\w'-]{1,20})\s*:/gm)].map(m => m[1]));
+    const counts = new Map();
+    for (const m of text.matchAll(/\b([A-Z][a-z]{2,})\b/g)) { const n = m[1]; if (speakers.has(n) || COMMON.has(n)) continue; counts.set(n, (counts.get(n) || 0) + 1); }
+    for (const [n, c] of counts) if (c >= 2) { const re = new RegExp(`\\b${n}\\b`, 'g'); let m; while ((m = re.exec(text))) hits.push({i:m.index, j:m.index + n.length, tag:'third_party'}); }
+    for (const m of text.matchAll(/[^.!?\n]*\?/g)) { const s = m.index + (m[0].length - m[0].trimStart().length); if (m[0].trim().length > 3) hits.push({i:s, j:m.index + m[0].length, tag:'question', soft:true}); }
+    hits.sort((a, b) => a.i - b.i || (b.j - b.i) - (a.j - a.i));
+    const keep = []; let end = -1;
+    for (const h of hits) { if (h.soft) continue; if (h.i >= end) { keep.push(h); end = h.j; } }
+    let html = '', p = 0;
+    for (const h of keep) { const k = pol(h.tag); html += esc(text.slice(p, h.i)) + `<mark style="--hl:${HL[k][0]};--hc:${HL[k][1]}">${esc(text.slice(h.i, h.j))}<sup>${esc(tagLabel(h.tag))}</sup></mark>`; p = h.j; }
+    html += esc(text.slice(p));
+    out.innerHTML = html || '<span class="small">Type or paste a few lines, with or without “Name:” at the start of each.</span>';
+    const tally = new Map();
+    for (const h of hits) tally.set(h.tag, (tally.get(h.tag) || 0) + 1);
+    cues.innerHTML = [...tally].sort((a, b) => b[1] - a[1]).map(([t, c]) => `<span class="tag k-${pol(t)}">${esc(tagLabel(t))} × ${c}</span>`).join('');
+  }
+  let tm = 0;
+  ta.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(scan, 90); for (const b of document.querySelectorAll('.presets [data-s]')) b.setAttribute('aria-pressed', 'false'); });
+  for (const b of document.querySelectorAll('#try [data-s]')) b.addEventListener('click', () => { ta.value = SAMPLES[+b.dataset.s]; for (const x of document.querySelectorAll('#try [data-s]')) x.setAttribute('aria-pressed', x === b); scan(); });
+  $('scanClear').addEventListener('click', () => { ta.value = ''; for (const x of document.querySelectorAll('#try [data-s]')) x.setAttribute('aria-pressed', 'false'); scan(); ta.focus(); });
+  ta.value = SAMPLES[0]; scan();
+});
+
+/* ---------- Playbook ---------- */
+safe('playbook', () => {
+  const G = {boundary:'Set a boundary', clarify:'Keep others out', repair:'Build on a repair', de_escalate:'De-escalate', firm_rebuttal:'Correct the record', understand:'Intent versus conduct', persuade:'Renegotiate', disengage:'Step away'};
+  const goals = $('goals');
+  goals.innerHTML = TH.playbook.map((p, i) => `<button class="chip" role="tab" type="button" data-i="${i}" aria-selected="false" aria-pressed="false" aria-controls="script">${esc(G[p.g] || p.g)}</button>`).join('');
+  let curP = 0;
+  function show(i) {
+    curP = i; const p = TH.playbook[i];
+    for (const b of goals.children) { const on = +b.dataset.i === i; b.setAttribute('aria-selected', on); b.setAttribute('aria-pressed', on); }
+    $('script').innerHTML = `<p class="find-l"><b>Responds to:</b> ${esc(p.f)}</p>
+      <blockquote id="scriptText">“${esc(p.s)}”</blockquote>
+      <div class="row"><span class="small">Generated suggestion. Put it in your own words.</span><button class="copy" type="button" id="copyBtn"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><rect x="6" y="6" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 13V4a1 1 0 0 1 1-1h9" fill="none" stroke="currentColor" stroke-width="2"/></svg>Copy</button></div>
+      ${p.fu ? `<p><b>Then:</b> ${esc(p.fu)}</p>` : ''}
+      ${p.br?.length ? `<div class="branches">${p.br.map(b => `<div><b>If they ${esc(b.if_they)}</b><span>${esc(b.you_could)}</span></div>`).join('')}</div>` : ''}`;
+    $('stopbox').innerHTML = `<h3>When to stop</h3><p>${esc(p.stop)}</p><p class="safe">None of these assume it’s safe to respond. If you’re worried about how someone might react, you don’t have to use any of them. Leaving a conversation is always an option.</p>`;
+    $('copyBtn').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(p.s); toast('Copied'); }
+      catch (e) { const r = document.createRange(); r.selectNodeContents($('scriptText')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast('Selected. Copy it from here.'); }
+    });
+  }
+  goals.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(+b.dataset.i); });
+  show(0);
+});
+
+/* ---------- Product screens ---------- */
+safe('product', () => {
+  const TABS = [
+    ['briefing', 'Executive briefing', 'The central finding and the concern that started it, the conversation arc, concerns and positive signs side by side, and a reality check that keeps documented, reported, context, interpretation and unknown apart.'],
+    ['inspector', 'Transcript inspector', 'The full transcript with cited passages highlighted, word counts (never called speaking time), search and filters. Select any turn to see what was observed, how it might be read, and what it can’t show.'],
+    ['kb', 'Knowledge base', 'Ninety-seven concept cards from research, theory, clinical formulation, practitioner technique and popular usage, each labelled by kind, with what it can and cannot show and its sources.'],
+    ['audit', 'Logic & mechanism audit', 'A plain-language decoder, contradictions, argument maps, reasoning problems, mechanisms, the relationship map, the requests ledger, boundaries and consent, and competing explanations.'],
+    ['playbook', 'Response playbook & sources', 'Options for each goal, each with a script, follow-up, “if they…” branches and a stop condition, then what remains unknown, the checks actually performed, and references.'],
+  ];
+  const wrap = $('tabs5'), img = $('shot'), firstSrc = img.src;
+  wrap.innerHTML = TABS.map((t, i) => `<button role="tab" type="button" data-i="${i}" aria-selected="${i === 0}">${esc(t[1])}</button>`).join('');
+  function show(i) { const t = TABS[i]; img.src = IMGS[t[0]] ? 'data:image/webp;base64,' + IMGS[t[0]] : firstSrc; img.alt = `Subtext app, ${t[1]} tab, Saturday night example`; $('tabdesc').textContent = t[2]; for (const b of wrap.children) b.setAttribute('aria-selected', +b.dataset.i === i); }
+  wrap.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(+b.dataset.i); });
+  show(0);
+  if (!reduce && matchMedia('(pointer:fine)').matches) {
+    const st = $('stage3d'), sc = $('screen');
+    st.addEventListener('pointermove', e => { const r = st.getBoundingClientRect(); const px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5; sc.style.setProperty('--ry', (px * 14 - 4).toFixed(2) + 'deg'); sc.style.setProperty('--rx', (-py * 10 + 2).toFixed(2) + 'deg'); });
+    st.addEventListener('pointerleave', () => { sc.style.removeProperty('--ry'); sc.style.removeProperty('--rx'); });
+  }
+});
+
+/* ---------- Constellation ---------- */
+safe('kb', () => {
+  const KC = {empirical:'#7fd0c3', theory:'#c5bbe8', clinical:'#f4a08a', practitioner:'#e9b453', popular:'#9aa3b5', logic:'#8db4f5'};
+  const KB = D.kb;
+  const bySize = [...new Set(KB.map(c => c.d))].sort((a, b) => KB.filter(c => c.d === b).length - KB.filter(c => c.d === a).length);
+  const doms = []; while (bySize.length) { doms.push(bySize.shift()); if (bySize.length) doms.push(bySize.pop()); }
+  const W = 1000, H = 800, cx = 500, cy = 400;
+  const pos = {}, dpos = {};
+  doms.forEach((d, i) => {
+    const a = -Math.PI / 2 + i / doms.length * Math.PI * 2;
+    const rx = 312, ry = 278;
+    const x = cx + Math.cos(a) * rx, y = cy + Math.sin(a) * ry;
+    dpos[d] = [x, y, a];
+    KB.filter(c => c.d === d).forEach((c, j) => { const r = 17 * Math.sqrt(j + .6), t = j * 2.39996; pos[c.id] = [x + Math.cos(t) * r, y + Math.sin(t) * r]; });
+  });
+  const svg = $('skysvg');
+  let s = `<style>#skysvg .n{animation:tw 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes tw{50%{opacity:.6}}</style><g stroke="#2b3a5f" stroke-width="1">`;
+  for (const c of KB) { const [x, y] = pos[c.id], [dx, dy] = dpos[c.d]; s += `<line x1="${dx.toFixed(1)}" y1="${dy.toFixed(1)}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`; }
+  s += `</g><text x="${cx}" y="${cy - 6}" text-anchor="middle" font-family="Literata,serif" font-size="96" fill="#f6f3ec" fill-opacity=".9">97</text><text x="${cx}" y="${cy + 36}" text-anchor="middle" font-family="Atkinson Next,sans-serif" font-size="22" font-weight="700" fill="#8b94ad">concept cards</text>`;
+  doms.forEach((d, di) => { const [x, y, a] = dpos[d]; const n = KB.filter(c => c.d === d).length; const rr = 17 * Math.sqrt(n) + 16; const lx = x + Math.cos(a) * rr, ly = y + Math.sin(a) * rr; const anchor = Math.cos(a) > .3 ? 'start' : Math.cos(a) < -.3 ? 'end' : 'middle'; const lines = []; for (const w of d.split(' ')) { if (lines.length && (lines[lines.length - 1] + ' ' + w).length <= 13) lines[lines.length - 1] += ' ' + w; else lines.push(w); } const tw = Math.max(...lines.map(l => l.length)) * 10.6 + 6; let anc = anchor; let X = lx; if (anc === 'end' && X - tw < 8) X = 8 + tw; if (anc === 'start' && X + tw > 992) X = 992 - tw; if (anc === 'middle') X = Math.min(992 - tw / 2, Math.max(8 + tw / 2, X)); const y0 = Math.min(790 - (lines.length - 1) * 21, Math.max(22, ly + (Math.sin(a) > .5 ? 18 : Math.sin(a) < -.5 ? -6 - (lines.length - 1) * 21 : 6 - (lines.length - 1) * 10))); s += `<text class="dom" x="${X.toFixed(1)}" y="${y0.toFixed(1)}" text-anchor="${anc}" font-size="18">${lines.map((l, k) => `<tspan x="${X.toFixed(1)}" dy="${k ? 21 : 0}">${esc(l)}</tspan>`).join('')}</text>`; });
+  KB.forEach((c, i) => { const [x, y] = pos[c.id]; s += `<circle class="n" data-id="${esc(c.id)}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="8.5" fill="${KC[c.k]}" stroke="rgba(0,0,0,0)" stroke-width="14" pointer-events="all" style="animation-delay:${(i % 13) * .37}s"><title>${esc(c.t)}</title></circle>`; });
+  s += `<circle id="selring" r="15" fill="none" stroke="#f6f3ec" stroke-width="2.5" pointer-events="none"/>`;
+  svg.innerHTML = s;
+  const nodes = [...svg.querySelectorAll('circle.n')];
+  const on = new Set(Object.keys(KC));
+  let q = '', sel = 'darvo';
+  const kinds = $('kinds');
+  kinds.innerHTML = Object.entries(D.kinds).map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="true" style="--c:${KC[k]}"><i></i>${esc(l)} · ${KB.filter(c => c.k === k).length}</button>`).join('');
+  const match = c => on.has(c.k) && (!q || (c.t + ' ' + c.d + ' ' + c.def).toLowerCase().includes(q));
+  function paint() {
+    nodes.forEach(n => { const c = KB.find(x => x.id === n.dataset.id); n.classList.toggle('dim', !match(c)); if (c.id === sel) { const ring = $('selring'); ring.setAttribute('cx', n.getAttribute('cx')); ring.setAttribute('cy', n.getAttribute('cy')); } });
+    const res = q ? KB.filter(match).slice(0, 10) : [];
+    $('kbres').innerHTML = q ? (res.length ? res.map(c => `<button type="button" data-id="${esc(c.id)}">${esc(c.t)}</button>`).join('') : '<span class="small">No cards match.</span>') : '<span class="small">Or try:</span>' + ['darvo', 'consent', 'triangulation', 'framing', 'tactical_empathy'].filter(id => KB.some(c => c.id === id)).map(id => `<button type="button" data-id="${id}">${esc(KB.find(c => c.id === id).t)}</button>`).join('');
+    const c = KB.find(x => x.id === sel) || KB[0];
+    $('kbdetail').innerHTML = `<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="tag" style="background:${KC[c.k]}22;color:${KC[c.k]}">${esc(D.kinds[c.k])}</span><span class="small">${esc(c.d)}</span></div>
+      <h3>${esc(c.t)}</h3><p class="def">${esc(c.def)}</p><p class="lim"><b>What it can’t show.</b> ${esc(c.lim)}</p>`;
+  }
+  svg.addEventListener('click', e => { const n = e.target.closest('circle.n'); if (n) { sel = n.dataset.id; paint(); } });
+  $('kbres').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { sel = b.dataset.id; paint(); } });
+  kinds.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const k = b.dataset.k; on.has(k) ? on.delete(k) : on.add(k); if (!on.size) Object.keys(KC).forEach(x => on.add(x)); for (const x of kinds.children) x.setAttribute('aria-pressed', on.has(x.dataset.k)); paint(); });
+  $('kbq').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); const first = KB.find(match); if (q && first) sel = first.id; paint(); });
+  paint();
+});
+
+/* ---------- Privacy ---------- */
+safe('privacy', () => {
+  const ic = p => `<svg viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="#5b4c9e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+  const ITEMS = [
+    [ic('<path d="M14 7H7v20h7M21 11l-6 6 6 6M15 17h14"/>'), 'Quick exit, one press away', 'The Quick exit button, or Esc twice, clears the page and opens a weather search. This page has one too. It can’t erase your browser history, so use a private window if that matters.'],
+    [ic('<rect x="7" y="13" width="20" height="15" rx="3"/><path d="M11 13V9a6 6 0 0 1 12 0v4"/>'), 'Nothing saved unless you choose', 'What you paste stays in that browser tab. Remembering your key or an analysis is off until you turn it on, and Delete everything removes all of it.'],
+    [ic('<circle cx="17" cy="17" r="11"/><path d="M9 9l16 16"/>'), 'No accounts, no tracking', 'No sign-up, analytics or notifications. This showcase page makes no network requests at all.'],
+    [ic('<path d="M5 17h18M17 10l7 7-7 7"/><circle cx="28" cy="17" r="2"/>'), 'Your words go to one place', 'A full analysis is sent only to Anthropic, with your own key, and only when you press Analyse. The app’s security policy blocks every other site.'],
+    [ic('<path d="M8 25V9M8 9h14l-3 5 3 5H8"/>'), 'Works without AI', 'No key? The offline keyword scan runs entirely on your device, like the one above, and labels what it finds as cues, not findings.'],
+    [ic('<rect x="6" y="8" width="22" height="18" rx="3"/><path d="M11 14h12M11 19h7"/>'), 'Discreet by design', 'Swap names for aliases before anything is sent, and switch the browser tab to show “Notes” and a plain icon.'],
+  ];
+  $('priv').innerHTML = ITEMS.map(([i, h, p]) => `<div class="pv">${i}<h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+});
+}
+</script>
+</body>
+</html>

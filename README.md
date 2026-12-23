@@ -86,6 +86,18 @@ src/
     exportCase.ts         interactive HTML and JSON export (never includes the key)
 ```
 
+## Showcase site
+
+`showcase/index.html` is a one-page website that introduces Subtext: an animated reading lens, a scroll-through of the fictional Saturday night demo with its relationship map drawing itself, the offline keyword scan, the response playbook, app screens and all 97 concept cards. Like the app, it is one self-contained file that loads nothing from the internet and stores nothing, and it has the quick exit (button or Esc twice).
+
+Every quote, label and confidence word on it comes from the app's own data. To rebuild it after changing the demos, the knowledge base or the page itself:
+
+```sh
+npm run showcase   # re-exports the data to showcase/src/data.json and writes showcase/index.html
+```
+
+The page templates are `showcase/src/head.html` (styles), `body.html` (sections) and `script.html` (behaviour); app screenshots are in `showcase/src/screens/`. The showcase is not part of `npm run build`, so it does not change what the hosted app serves.
+
 ## Limits
 
 A transcript shows what was said, not what happened outside it, how it sounded, or what anyone intended. A transcript of an allegation shows that it was made, not that the event occurred. Research describes patterns across groups of people; Subtext uses it to suggest questions, never to label a person. If you are worried about your safety, a trained domestic abuse or relationship support service can help you plan next steps.
